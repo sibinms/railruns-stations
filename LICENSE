@@ -1,0 +1,16 @@
+RailRuns station facts
+
+The database in this repository (helplines.json, facts/, generated/ and the built stations.json) is
+made available under the Open Database License (ODbL) v1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Its individual contents are under the Database Contents License (DbCL) v1.0:
+https://opendatacommons.org/licenses/dbcl/1-0/
+
+It contains information from OpenStreetMap (https://www.openstreetmap.org/copyright),
+© OpenStreetMap contributors, made available under the ODbL, and from the datameet Indian Railways
+station list (https://github.com/datameet/railways), dedicated to the public domain under CC0.
+
+Anything shown from it must credit "© OpenStreetMap contributors".
+
+The scripts in scripts/ are under the MIT License: use them for anything, with no warranty.

@@ -1,0 +1,18 @@
+{
+ "helplines": [
+  {
+   "kind": "railwayHelpline",
+   "number": "139",
+   "notes": "Rail Madad: the railway's single helpline for security, medical help, complaints and enquiries.",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=1703201",
+   "checkedOn": "2026-12-07"
+  },
+  {
+   "kind": "emergency",
+   "number": "112",
+   "notes": "India's emergency number (police, fire, ambulance).",
+   "source": "https://112.gov.in/",
+   "checkedOn": "2026-12-07"
+  }
+ ]
+}

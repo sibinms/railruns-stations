@@ -35,8 +35,8 @@ Kinds:
 2. **datameet's station list** (CC0): names and positions for stations OpenStreetMap doesn't have yet.
 3. **RailTel's list of stations with RailWire Wi-Fi**
    ([railtel.in](https://www.railtel.in/key-projects/station-wi-fi-project.html)), the railway's own telecom company.
-   The page gives names by state; `scripts/from_railtel.py` matches each to a code in the same state and keeps only
-   single, clear matches. Names it couldn't match are listed under `unmatched` in `generated/railtel_wifi.json`:
+   The page gives names by state; `scripts/from_railtel.py` matches each to a code in the same state (allowing for
+   spelling differences such as "Narsaraopet" and "Narasaraopet") and keeps only single, clear matches. Names it couldn't match are listed under `unmatched` in `generated/railtel_wifi.json`:
    adding one by hand (a `wifi` fact with that page as its source) is an easy first contribution.
 4. **People**: `facts/<CODE>.json`, one file per station, each fact with an official source or
    "seen at the station", and the date it was checked. See [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -50,10 +50,11 @@ A missing fact means "nobody has added it yet", never "the station doesn't have 
 python scripts/fetch_osm.py      # slow and polite: one state at a time, from the public Overpass API
 python scripts/from_osm.py       # .cache/osm -> generated/osm.json
 python scripts/from_railtel.py --fetch && python scripts/from_railtel.py   # -> generated/railtel_wifi.json
-python scripts/build.py          # check everything, then write dist/stations.json
+python scripts/build.py          # check everything, then write dist/stations.json and dist/index.html
 python scripts/build.py --check  # check only (runs on every pull request)
 ```
 
-Every change merged into `main` is built and published on GitHub Pages as `stations.json`.
+Every change merged into `main` is built and published on GitHub Pages as `stations.json`, with a readable
+summary and station lookup at https://sibinms.github.io/railruns-stations/.
 The RailRuns server reads that file (its `STATION_FACTS_URL` setting) every few hours and keeps
 its own copy, so it never depends on this repository being reachable.

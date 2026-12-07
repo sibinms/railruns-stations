@@ -75,6 +75,10 @@ ALIASES = {"rd": "road", "cantonment": "cantt", "cant": "cantt", "terminal": "te
            "nagar": "nagar", "ngr": "nagar", "jn.": "jn"}
 
 
+# Matches checked by eye and found wrong: RailTel's name -> the code it must not get.
+NOT_THIS = {"Baranagar": "BIJ"}  # Baranagar Road (Kolkata), not Birnagar
+
+
 def fetch() -> int:
     """One polite request. The site accepts only older TLS settings, which Python can still offer."""
     context = ssl.create_default_context()
@@ -116,6 +120,16 @@ def loose_key(name: str) -> str:
     text = text.replace("ee", "i").replace("oo", "u").replace("y", "i").replace("w", "v").replace("h", "")
     text = re.sub(r"(.)\1+", r"\1", text)
     return text
+
+
+def sound_key(name: str) -> str:
+    """The name's consonants, for spellings that differ in vowels: "Mokama" and "Mokameh", "Narsaraopet" and
+    "Narasaraopet", "Rajampet" and "Razampet". Short names give no key: too many of them sound alike."""
+    text = "".join(words(name)).replace("ph", "f").replace("z", "j").replace("w", "v").replace("q", "k")
+    if not text:
+        return ""
+    key = re.sub(r"(.)\1+", r"\1", text[0] + re.sub(r"[aeiouyh]", "", text[1:]))
+    return key if len(key) >= 5 else ""
 
 
 def variants(name: str) -> list[str]:
@@ -179,8 +193,8 @@ def main() -> int:
                 if state and not states[code]:
                     states[code].add(state)
 
-    index: dict[str, dict[str, dict[str, set[str]]]] = {"exact": defaultdict(lambda: defaultdict(set)),
-                                                        "loose": defaultdict(lambda: defaultdict(set))}
+    index: dict[str, dict[str, dict[str, set[str]]]] = {tier: defaultdict(lambda: defaultdict(set))
+                                                        for tier in ("exact", "loose", "sounds alike")}
     national: dict[str, set[str]] = defaultdict(set)
     for code, all_names in names.items():
         for name in all_names:
@@ -191,10 +205,14 @@ def main() -> int:
             for state in states.get(code) or ():
                 index["exact"][state][e].add(code)
                 index["loose"][state][l].add(code)
+                if sound_key(name):
+                    index["sounds alike"][state][sound_key(name)].add(code)
 
     def find(name: str, home: set[str]) -> tuple[str | None, str]:
         for v in variants(name):
-            for tier, key in (("exact", exact_key(v)), ("loose", loose_key(v))):
+            for tier, key in (("exact", exact_key(v)), ("loose", loose_key(v)), ("sounds alike", sound_key(v))):
+                if not key:
+                    continue
                 hits = set().union(*(index[tier][s].get(key, set()) for s in home))
                 if len(hits) == 1:
                     return next(iter(hits)), tier
@@ -223,6 +241,8 @@ def main() -> int:
             seen.add(exact_key(name))
             listed += 1
             code, how = find(name, home)
+            if code and NOT_THIS.get(name) == code:
+                code, how = None, "checked: wrong match"
             explained.append(f"{state_name}\t{name}\t{code or ''}\t{how}\t{generated[code]['name'] if code else ''}")
             if code:
                 matched.add(code)

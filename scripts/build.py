@@ -1,6 +1,6 @@
 """Check every file and build dist/stations.json, the one file the RailRuns server reads.
 
-    python scripts/build.py           check, then build dist/stations.json
+    python scripts/build.py           check, then build dist/stations.json and dist/index.html (a readable summary)
     python scripts/build.py --check   check only (what runs on every pull request)
 
 Inputs
@@ -17,6 +17,7 @@ Exits with 1 and lists every problem if anything is wrong, so a bad pull request
 from __future__ import annotations
 
 import glob
+import html
 import json
 import os
 import re
@@ -173,6 +174,137 @@ def merge(generated: dict, facts: dict[str, dict], extracted: str, wifi: dict | 
     return stations
 
 
+LABELS = {
+    "wifi": "Wi-Fi", "wheelchair": "Wheelchair", "accessibleToilet": "Accessible toilet", "lift": "Lift",
+    "escalator": "Escalator", "batteryCar": "Battery car", "waitingRoom": "Waiting room",
+    "acWaitingRoom": "AC waiting room", "lounge": "Lounge", "retiringRoom": "Retiring room",
+    "cloakRoom": "Cloak room", "toilets": "Toilets", "drinkingWater": "Drinking water", "food": "Food",
+    "atm": "ATM", "pharmacy": "Pharmacy", "ticketCounter": "Ticket counter", "enquiry": "Enquiry",
+    "parking": "Parking", "taxi": "Taxi", "hospital": "Hospital", "police": "Police", "bus": "Bus",
+    "hotel": "Hotel", "station": "Station", "stationMaster": "Station master", "rpf": "RPF post",
+    "grp": "Railway police (GRP)",
+}
+REPO = "https://github.com/sibinms/railruns-stations"
+
+
+def page(built: dict, wifi: dict) -> str:
+    """dist/index.html: what the file holds, where it comes from and how to help, readable by anyone."""
+    stations = built["stations"]
+
+    def count(field: str) -> dict[str, int]:
+        out: dict[str, int] = {}
+        for s in stations.values():
+            for kind in {item["kind"] for item in s.get(field) or []}:
+                out[kind] = out.get(kind, 0) + 1
+        return dict(sorted(out.items(), key=lambda kv: -kv[1]))
+
+    def rows(counts: dict[str, int]) -> str:
+        if not counts:
+            return '<tr><td colspan="2">None yet</td></tr>'
+        return "".join(f"<tr><td>{html.escape(LABELS.get(k, k))}</td><td>{n:,}</td></tr>" for k, n in counts.items())
+
+    total = len(stations)
+    with_any = sum(1 for s in stations.values() if s.get("facilities") or s.get("nearby") or s.get("contacts"))
+    unmatched = sum(len(v) for v in (wifi.get("unmatched") or {}).values())
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RailRuns station facts</title>
+<style>
+:root {{ color-scheme: light dark; --ink: #1a1d1a; --soft: #5b625b; --line: #dfe3df; --bg: #fff; --accent: #0b6b3a; }}
+@media (prefers-color-scheme: dark) {{ :root {{ --ink: #e8ebe8; --soft: #a3aba3; --line: #2e332e; --bg: #111411; --accent: #6fd49b; }} }}
+body {{ margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }}
+main {{ max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }}
+h1 {{ font-size: 1.8rem; margin: 0 0 .25rem; }} h2 {{ font-size: 1.2rem; margin: 2.2rem 0 .6rem; }}
+p, li {{ color: var(--soft); }} a {{ color: var(--accent); }}
+.big {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .75rem; margin: 1.5rem 0; }}
+.big div {{ border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; }}
+.big b {{ display: block; font-size: 1.6rem; color: var(--ink); }} .big span {{ color: var(--soft); font-size: .9rem; }}
+table {{ width: 100%; border-collapse: collapse; }} td {{ padding: .4rem 0; border-bottom: 1px solid var(--line); }}
+td + td {{ text-align: right; font-variant-numeric: tabular-nums; }}
+.cols {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0 2rem; }}
+form {{ display: flex; gap: .5rem; }} input {{ flex: 1; font: inherit; padding: .55rem .7rem; border: 1px solid var(--line);
+  border-radius: 10px; background: transparent; color: var(--ink); text-transform: uppercase; }}
+button {{ font: inherit; padding: .55rem 1rem; border: 0; border-radius: 10px; background: var(--accent); color: var(--bg); }}
+#found {{ margin-top: 1rem; }} #found ul {{ padding-left: 1.2rem; }}
+</style>
+</head>
+<body>
+<main>
+<h1>RailRuns station facts</h1>
+<p>Open facts about every Indian railway station: what's at the station, what's a short walk away and the numbers to call.
+Free to use under the <a href="{REPO}/blob/main/LICENSE">ODbL</a>. Updated {html.escape(built["builtOn"])}.
+Not an official Indian Railways source.</p>
+
+<div class="big">
+<div><b>{total:,}</b><span>stations</span></div>
+<div><b>{with_any:,}</b><span>with at least one fact</span></div>
+<div><b>{total - with_any:,}</b><span>with a name and position only</span></div>
+</div>
+
+<h2>Look up a station</h2>
+<form id="look"><label for="code" hidden>Station code</label>
+<input id="code" placeholder="Station code, like NDLS" autocomplete="off" maxlength="6"><button>Show</button></form>
+<div id="found"></div>
+
+<h2>How many stations have each fact</h2>
+<div class="cols">
+<div><p>At the station</p><table>{rows(count("facilities"))}</table></div>
+<div><p>Within 300 m</p><table>{rows(count("nearby"))}</table><p>Station phone numbers</p><table>{rows(count("contacts"))}</table></div>
+</div>
+<p>A missing fact means nobody has added it yet, not that the station doesn't have it.</p>
+
+<h2>Where the facts come from</h2>
+<ul>
+<li><a href="https://www.openstreetmap.org/">OpenStreetMap</a> (© OpenStreetMap contributors): stations and the places mapped around them.</li>
+<li><a href="https://github.com/datameet/railways">datameet's station list</a>: names and positions OpenStreetMap doesn't have yet.</li>
+<li><a href="https://www.railtel.in/key-projects/station-wi-fi-project.html">RailTel's list of stations with Wi-Fi</a>.
+{unmatched:,} names on it still need matching to a station code.</li>
+<li>People who saw it at the station or found it on an official railway page.</li>
+</ul>
+
+<h2>Help fill it in</h2>
+<p><a href="{REPO}/issues/new?template=suggest.yml">Suggest a fact for a station</a> (needs a free GitHub account), or
+<a href="{REPO}/blob/main/CONTRIBUTING.md">add it yourself</a>. The whole file: <a href="stations.json">stations.json</a>.</p>
+</main>
+<script>
+const labels = {json.dumps(LABELS)};
+let data;
+document.getElementById("look").addEventListener("submit", async (e) => {{
+  e.preventDefault();
+  const out = document.getElementById("found");
+  const code = document.getElementById("code").value.trim().toUpperCase();
+  if (!code) return;
+  out.textContent = "Looking…";
+  try {{ data = data || await (await fetch("stations.json")).json(); }}
+  catch {{ out.textContent = "Couldn't load the list. Try again."; return; }}
+  const s = data.stations[code];
+  out.replaceChildren();
+  const h = document.createElement("p");
+  if (!s) {{ h.textContent = "No station with the code " + code + "."; out.append(h); return; }}
+  h.innerHTML = "<b></b>"; h.firstChild.textContent = s.name + " (" + code + ")"; out.append(h);
+  const parts = [["At the station", (s.facilities || []).map(f => labels[f.kind] + (f.where ? ", " + f.where : ""))],
+                 ["Within 300 m", (s.nearby || []).map(f => labels[f.kind] + (f.distanceMeters ? ", " + f.distanceMeters + " m" : ""))],
+                 ["Phone", (s.contacts || []).map(f => labels[f.kind] + ": " + f.number)]];
+  let any = false;
+  for (const [title, items] of parts) {{
+    if (!items.length) continue;
+    any = true;
+    const t = document.createElement("p"); t.textContent = title;
+    const ul = document.createElement("ul");
+    for (const i of items) {{ const li = document.createElement("li"); li.textContent = i; ul.append(li); }}
+    out.append(t, ul);
+  }}
+  if (!any) {{ const p = document.createElement("p"); p.textContent = "Nothing added for this station yet."; out.append(p); }}
+}});
+</script>
+</body>
+</html>
+"""
+
+
 def main() -> int:
     check_only = "--check" in sys.argv
     problems = Problems()
@@ -214,6 +346,9 @@ def main() -> int:
         json.dump(built, f, ensure_ascii=False, separators=(",", ":"))
     size = os.path.getsize(out)
     print(f"Built dist/stations.json: {len(built['stations'])} stations, {size / 1e6:.1f} MB")
+    with open(os.path.join(ROOT, "dist", "index.html"), "w", encoding="utf-8") as f:
+        f.write(page(built, wifi or {}))
+    print("Built dist/index.html")
     return 0
 
 

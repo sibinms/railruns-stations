@@ -12,6 +12,14 @@ Thank you. Every fact needs a source, so travellers can trust it.
 - Something on the map near a station (a pharmacy, a taxi stand) is best added to
   [OpenStreetMap](https://www.openstreetmap.org); it reaches this file at the next extract.
 
+## Where to look
+
+Each railway zone's own website (`<zone>.indianrailways.gov.in`) has published lists, division by division:
+station phone numbers ("way stations telephone numbers", "BSNL & railway phones at stations"), retiring rooms
+and their tariffs, and facilities for Divyangjan (wheelchairs, lifts, ramps, battery cars). They are official, so
+they can be used, but they are scattered, often years old, and many moved when the zones' websites were rebuilt in
+2026. Check the date on the page and use the newest one you can find.
+
 ## The easy way
 
 [Suggest a station fact](https://github.com/sibinms/railruns-stations/issues/new?template=suggest.yml): a short form,

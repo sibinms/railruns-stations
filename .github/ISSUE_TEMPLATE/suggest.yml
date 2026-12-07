@@ -1,0 +1,39 @@
+name: Suggest a station fact
+description: Something at a station is missing or wrong. No coding needed.
+title: "Station fact: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: station
+    attributes:
+      label: Station code
+      description: Filled in when you come from the RailRuns app. Example KTYM.
+      placeholder: KTYM
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's missing or wrong?
+      placeholder: "Lift on platforms 1 and 2. / There is no Wi-Fi any more."
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you know?
+      options:
+        - I saw it at the station
+        - An official railway page or notice (link below)
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the official page
+      description: Only for official railway pages. Leave empty if you saw it yourself.
+      placeholder: https://
+  - type: markdown
+    attributes:
+      value: |
+        Please don't write anyone's personal phone number. Only official station numbers can be added.

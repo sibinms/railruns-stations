@@ -12,7 +12,12 @@ Thank you. Every fact needs a source, so travellers can trust it.
 - Something on the map near a station (a pharmacy, a taxi stand) is best added to
   [OpenStreetMap](https://www.openstreetmap.org); it reaches this file at the next extract.
 
-## How
+## The easy way
+
+[Suggest a station fact](https://github.com/sibinms/railruns-stations/issues/new?template=suggest.yml): a short form,
+no coding. Someone checks it and adds it.
+
+## How (pull request)
 
 Add or edit `facts/<CODE>.json` (the station code in capitals, `KTYM.json`):
 

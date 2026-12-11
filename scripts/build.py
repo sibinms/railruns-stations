@@ -240,7 +240,12 @@ def page(built: dict, wifi: dict) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RailRuns station facts</title>
+<title>RailRuns station facts: open data on Indian railway stations</title>
+<meta name="description" content="Open facts about {len(stations):,} Indian railway stations: facilities, what's a short walk away and phone numbers. Free to reuse under the ODbL, from the makers of the RailRuns train app.">
+<link rel="canonical" href="https://railruns.org/">
+<meta property="og:title" content="RailRuns station facts">
+<meta property="og:url" content="https://railruns.org/">
+<meta property="og:site_name" content="RailRuns">
 <style>
 :root {{ color-scheme: light dark; --ink: #1a1d1a; --soft: #5b625b; --line: #dfe3df; --bg: #fff; --accent: #0b6b3a; }}
 @media (prefers-color-scheme: dark) {{ :root {{ --ink: #e8ebe8; --soft: #a3aba3; --line: #2e332e; --bg: #111411; --accent: #6fd49b; }} }}
@@ -266,6 +271,8 @@ button {{ font: inherit; padding: .55rem 1rem; border: 0; border-radius: 10px; b
 <p>Open facts about every Indian railway station: what's at the station, what's a short walk away and the numbers to call.
 Free to use under the <a href="{REPO}/blob/main/LICENSE">ODbL</a>. Updated {html.escape(built["builtOn"])}.
 Not an official Indian Railways source.</p>
+<p>Made by <a href="https://railruns.com/">RailRuns</a>, the free train app for live running status, platforms and
+coach position. Station pages: <a href="https://railruns.com/stations/">railruns.com/stations</a>.</p>
 
 <div class="big">
 <div><b>{total:,}</b><span>stations</span></div>

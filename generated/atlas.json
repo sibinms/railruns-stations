@@ -1,0 +1,3256 @@
+{
+ "source": "https://indianrailways.gov.in/map/map/index.html",
+ "checkedOn": "2026-12-11",
+ "stations": {
+  "AGS": {
+   "name": "Agas",
+   "location": {
+    "latitude": 22.501881,
+    "longitude": 72.884139
+   }
+  },
+  "AHL": {
+   "name": "Ajharail Halt",
+   "location": {
+    "latitude": 25.764979,
+    "longitude": 87.859086
+   }
+  },
+  "AKQ": {
+   "name": "Sambanarkoil",
+   "location": {
+    "latitude": 11.103464,
+    "longitude": 79.734336
+   }
+  },
+  "ALMU": {
+   "name": "Almau Halt",
+   "location": {
+    "latitude": 25.264248,
+    "longitude": 82.475584
+   }
+  },
+  "ALUH": {
+   "name": "Alauli",
+   "location": {
+    "latitude": 25.64399,
+    "longitude": 86.412168
+   }
+  },
+  "AM": {
+   "name": "Amli",
+   "location": {
+    "latitude": 25.827946,
+    "longitude": 76.286126
+   }
+  },
+  "AMAN": {
+   "name": "Aman Lodge",
+   "location": {
+    "latitude": 18.998012,
+    "longitude": 73.275508
+   }
+  },
+  "AMBG": {
+   "name": "Arambagh PC Sen",
+   "location": {
+    "latitude": 22.88805,
+    "longitude": 87.791581
+   }
+  },
+  "AOH": {
+   "name": "Achalganj Halt",
+   "location": {
+    "latitude": 26.441938,
+    "longitude": 80.551167
+   }
+  },
+  "APDH": {
+   "name": "Amba Pendapur Halt",
+   "location": {
+    "latitude": 25.263979,
+    "longitude": 85.530061
+   }
+  },
+  "ARNB": {
+   "name": "Amarun Halt",
+   "location": {
+    "latitude": 23.368972,
+    "longitude": 87.909123
+   }
+  },
+  "ATTB": {
+   "name": "Atari Border",
+   "location": {
+    "latitude": 31.591709,
+    "longitude": 74.594726
+   }
+  },
+  "ATX": {
+   "name": "Alinagar Tola Halt",
+   "location": {
+    "latitude": 25.847147,
+    "longitude": 87.328175
+   }
+  },
+  "AWP": {
+   "name": "Aghwanpur",
+   "location": {
+    "latitude": 28.920884,
+    "longitude": 78.715704
+   }
+  },
+  "AWZ": {
+   "name": "Ahiwara",
+   "location": {
+    "latitude": 21.363898,
+    "longitude": 81.417987
+   }
+  },
+  "BAHP": {
+   "name": "Band Hamirpur Halt",
+   "location": {
+    "latitude": 26.418933,
+    "longitude": 80.584186
+   }
+  },
+  "BATA": {
+   "name": "Bantva",
+   "location": {
+    "latitude": 21.492955,
+    "longitude": 70.07677
+   }
+  },
+  "BBHT": {
+   "name": "Barabar Halt",
+   "location": {
+    "latitude": 25.008124,
+    "longitude": 84.977017
+   }
+  },
+  "BBI": {
+   "name": "Barabani",
+   "location": {
+    "latitude": 23.742723,
+    "longitude": 87.018292
+   }
+  },
+  "BBNH": {
+   "name": "Bedara Bommanahalli",
+   "location": {
+    "latitude": 14.136527,
+    "longitude": 76.224832
+   }
+  },
+  "BBRD": {
+   "name": "Bhuban Road",
+   "location": {
+    "latitude": 20.922092,
+    "longitude": 85.797216
+   }
+  },
+  "BCHT": {
+   "name": "Barh Court Halt",
+   "location": {
+    "latitude": 25.45297,
+    "longitude": 85.689178
+   }
+  },
+  "BGBG": {
+   "name": "Badhai Balamgarh Halt",
+   "location": {
+    "latitude": 30.454366,
+    "longitude": 74.435108
+   }
+  },
+  "BGRP": {
+   "name": "Bagarpur Halt",
+   "location": {
+    "latitude": 29.072489,
+    "longitude": 78.277631
+   }
+  },
+  "BHAP": {
+   "name": "Barhapur Halt",
+   "location": {
+    "latitude": 25.41298,
+    "longitude": 85.871166
+   }
+  },
+  "BHES": {
+   "name": "BHEL Ranipettai",
+   "location": {
+    "latitude": 12.984407,
+    "longitude": 79.285984
+   }
+  },
+  "BHGP": {
+   "name": "Bhagirathpur Halt",
+   "location": {
+    "latitude": 27.29844,
+    "longitude": 83.387894
+   }
+  },
+  "BHQ": {
+   "name": "Bhanohad Punjab Halt",
+   "location": {
+    "latitude": 30.85094,
+    "longitude": 75.706686
+   }
+  },
+  "BHUL": {
+   "name": "Bhauli",
+   "location": {
+    "latitude": 29.463815,
+    "longitude": 76.897555
+   }
+  },
+  "BHVP": {
+   "name": "Bhavpura",
+   "location": {
+    "latitude": 23.032782,
+    "longitude": 70.644262
+   }
+  },
+  "BIRA": {
+   "name": "Bira",
+   "location": {
+    "latitude": 22.789928,
+    "longitude": 88.572109
+   }
+  },
+  "BIYA": {
+   "name": "Baniyana",
+   "location": {
+    "latitude": 26.822983,
+    "longitude": 76.296248
+   }
+  },
+  "BJPD": {
+   "name": "Bajipada",
+   "location": {
+    "latitude": 20.539834,
+    "longitude": 86.36353
+   }
+  },
+  "BKNO": {
+   "name": "Bikna Halt",
+   "location": {
+    "latitude": 23.24409,
+    "longitude": 87.096997
+   }
+  },
+  "BKQ": {
+   "name": "Barkatha",
+   "location": {
+    "latitude": 26.202469,
+    "longitude": 89.111094
+   }
+  },
+  "BLRA": {
+   "name": "Bilara",
+   "location": {
+    "latitude": 26.186353,
+    "longitude": 73.700191
+   }
+  },
+  "BMSR": {
+   "name": "Bhimasar",
+   "location": {
+    "latitude": 23.186261,
+    "longitude": 70.175175
+   }
+  },
+  "BMWS": {
+   "name": "Bamanwas",
+   "location": {
+    "latitude": 26.5348,
+    "longitude": 76.578184
+   }
+  },
+  "BNJH": {
+   "name": "Baranjh",
+   "location": {
+    "latitude": 22.912118,
+    "longitude": 78.872175
+   }
+  },
+  "BNKM": {
+   "name": "Vina Ekma Halt",
+   "location": {
+    "latitude": 26.05334,
+    "longitude": 86.609827
+   }
+  },
+  "BNKR": {
+   "name": "Banka Road",
+   "location": {
+    "latitude": 24.890025,
+    "longitude": 86.912416
+   }
+  },
+  "BNPD": {
+   "name": "Bank Note Press",
+   "location": {
+    "latitude": 22.986911,
+    "longitude": 76.06362
+   }
+  },
+  "BNST": {
+   "name": "Banstala Halt",
+   "location": {
+    "latitude": 22.421299,
+    "longitude": 87.0633
+   }
+  },
+  "BPAH": {
+   "name": "Benipur Halt",
+   "location": {
+    "latitude": 26.060975,
+    "longitude": 86.16352
+   }
+  },
+  "BPPA": {
+   "name": "Bhopatpur",
+   "location": {
+    "latitude": 28.451854,
+    "longitude": 79.812241
+   }
+  },
+  "BPUR": {
+   "name": "Baidpur",
+   "location": {
+    "latitude": 26.874993,
+    "longitude": 78.979959
+   }
+  },
+  "BRBC": {
+   "name": "Barpali Road",
+   "location": {
+    "latitude": 22.042088,
+    "longitude": 83.787159
+   }
+  },
+  "BRBH": {
+   "name": "Bhojpur Rohtas Border Halt",
+   "location": {
+    "latitude": 25.252693,
+    "longitude": 84.329586
+   }
+  },
+  "BRDV": {
+   "name": "Baradev Halt",
+   "location": {
+    "latitude": 26.720922,
+    "longitude": 80.385187
+   }
+  },
+  "BRMX": {
+   "name": "Burmi Halt",
+   "location": {
+    "latitude": 27.473895,
+    "longitude": 80.548223
+   }
+  },
+  "BRNL": {
+   "name": "Baruanagar",
+   "location": {
+    "latitude": 27.143918,
+    "longitude": 95.232703
+   }
+  },
+  "BRYC": {
+   "name": "Bareilly Cantt Jn",
+   "location": {
+    "latitude": 28.31034,
+    "longitude": 79.427683
+   }
+  },
+  "BSDN": {
+   "name": "Basundhara",
+   "location": {
+    "latitude": 27.4869,
+    "longitude": 78.535184
+   }
+  },
+  "BSLH": {
+   "name": "Bisalehalli",
+   "location": {
+    "latitude": 13.481496,
+    "longitude": 75.966799
+   }
+  },
+  "BUGM": {
+   "name": "Berugram Halt",
+   "location": {
+    "latitude": 23.105345,
+    "longitude": 87.986788
+   }
+  },
+  "BUHY": {
+   "name": "Budhi",
+   "location": {
+    "latitude": 32.439949,
+    "longitude": 75.435248
+   }
+  },
+  "BUJA": {
+   "name": "Bhujia",
+   "location": {
+    "latitude": 27.089556,
+    "longitude": 78.969128
+   }
+  },
+  "BUMA": {
+   "name": "Bhalumuda",
+   "location": {
+    "latitude": 22.150561,
+    "longitude": 83.435285
+   }
+  },
+  "BWCN": {
+   "name": "Bowaichandi",
+   "location": {
+    "latitude": 23.131587,
+    "longitude": 87.726337
+   }
+  },
+  "CBR": {
+   "name": "Chaubepur",
+   "location": {
+    "latitude": 26.616731,
+    "longitude": 80.195365
+   }
+  },
+  "CDNA": {
+   "name": "Chandeshwar Asthan Halt",
+   "location": {
+    "latitude": 26.33812,
+    "longitude": 86.312596
+   }
+  },
+  "CDRG": {
+   "name": "Chandrugonda",
+   "location": {
+    "latitude": 17.387708,
+    "longitude": 80.621416
+   }
+  },
+  "CDX": {
+   "name": "Champadanga",
+   "location": {
+    "latitude": 22.834365,
+    "longitude": 87.978006
+   }
+  },
+  "CHAS": {
+   "name": "Chas",
+   "location": {
+    "latitude": 23.689266,
+    "longitude": 86.213169
+   }
+  },
+  "CHHL": {
+   "name": "Chhal",
+   "location": {
+    "latitude": 22.096593,
+    "longitude": 83.179934
+   }
+  },
+  "CHLI": {
+   "name": "Chikhloli Halt",
+   "location": {
+    "latitude": 19.187956,
+    "longitude": 73.212129
+   }
+  },
+  "CHULHE": {
+   "name": "Chulheta",
+   "location": {
+    "latitude": 23.952748,
+    "longitude": 78.023302
+   }
+  },
+  "CIC": {
+   "name": "Chandpipar Halt",
+   "location": {
+    "latitude": 26.274334,
+    "longitude": 86.722268
+   }
+  },
+  "CIKR": {
+   "name": "Chandikhole Road",
+   "location": {
+    "latitude": 20.707385,
+    "longitude": 86.146301
+   }
+  },
+  "CKHT": {
+   "name": "Chanka Halt",
+   "location": {
+    "latitude": 25.059392,
+    "longitude": 84.079331
+   }
+  },
+  "CKNA": {
+   "name": "Chikna",
+   "location": {
+    "latitude": 26.268946,
+    "longitude": 86.418212
+   }
+  },
+  "CNPI": {
+   "name": "Chandanpahari",
+   "location": {
+    "latitude": 24.395393,
+    "longitude": 86.98516
+   }
+  },
+  "CNRG": {
+   "name": "Chandor Goa",
+   "location": {
+    "latitude": 15.264856,
+    "longitude": 74.048201
+   }
+  },
+  "CPHT": {
+   "name": "Coopers Halt",
+   "location": {
+    "latitude": 23.157182,
+    "longitude": 88.585455
+   }
+  },
+  "CPYZ": {
+   "name": "Chhipayana Buzurg",
+   "location": {
+    "latitude": 28.627002,
+    "longitude": 77.461417
+   }
+  },
+  "CRDA": {
+   "name": "Chakardaha Halt",
+   "location": {
+    "latitude": 26.316322,
+    "longitude": 87.204416
+   }
+  },
+  "CSJ": {
+   "name": "Chhata",
+   "location": {
+    "latitude": 27.711932,
+    "longitude": 77.502271
+   }
+  },
+  "CTU": {
+   "name": "Chhatapur Road Halt",
+   "location": {
+    "latitude": 26.351939,
+    "longitude": 87.038843
+   }
+  },
+  "DATE": {
+   "name": "Dhatrigram",
+   "location": {
+    "latitude": 23.278969,
+    "longitude": 88.31176
+   }
+  },
+  "DBRI": {
+   "name": "Duburi",
+   "location": {
+    "latitude": 20.996213,
+    "longitude": 85.963425
+   }
+  },
+  "DCSN": {
+   "name": "Dudhichua",
+   "location": {
+    "latitude": 24.13813,
+    "longitude": 82.66965
+   }
+  },
+  "DED": {
+   "name": "Dandeli",
+   "location": {
+    "latitude": 15.272815,
+    "longitude": 74.617728
+   }
+  },
+  "DELI": {
+   "name": "Deoli",
+   "location": {
+    "latitude": 20.64136,
+    "longitude": 78.489518
+   }
+  },
+  "DGPI": {
+   "name": "Durgapuri",
+   "location": {
+    "latitude": 25.845309,
+    "longitude": 76.794485
+   }
+  },
+  "DGTB": {
+   "name": "Dekargaon",
+   "location": {
+    "latitude": 26.68082,
+    "longitude": 92.762511
+   }
+  },
+  "DGZ": {
+   "name": "Debiganj Halt",
+   "location": {
+    "latitude": 26.319586,
+    "longitude": 87.147218
+   }
+  },
+  "DHF": {
+   "name": "Dahej",
+   "location": {
+    "latitude": 21.708971,
+    "longitude": 72.589385
+   }
+  },
+  "DKU": {
+   "name": "Dumri Khurd",
+   "location": {
+    "latitude": 21.317933,
+    "longitude": 79.232719
+   }
+  },
+  "DLTR": {
+   "name": "Daulatpur Haryana",
+   "location": {
+    "latitude": 29.449941,
+    "longitude": 75.889183
+   }
+  },
+  "DLZ": {
+   "name": "Dholbaja",
+   "location": {
+    "latitude": 26.252946,
+    "longitude": 87.28221
+   }
+  },
+  "DNWN": {
+   "name": "Daniawan Jn",
+   "location": {
+    "latitude": 25.421597,
+    "longitude": 85.287012
+   }
+  },
+  "DRDG": {
+   "name": "Daridag",
+   "location": {
+    "latitude": 23.580604,
+    "longitude": 85.448892
+   }
+  },
+  "DRSV": {
+   "name": "Dharashiv",
+   "location": {
+    "latitude": 18.247908,
+    "longitude": 76.022979
+   }
+  },
+  "DSBS": {
+   "name": "D Samudhravalli",
+   "location": {
+    "latitude": 12.94263,
+    "longitude": 76.317338
+   }
+  },
+  "DSKA": {
+   "name": "Draksharama Halt",
+   "location": {
+    "latitude": 16.796824,
+    "longitude": 82.048532
+   }
+  },
+  "DTK": {
+   "name": "Duttapukur",
+   "location": {
+    "latitude": 22.768474,
+    "longitude": 88.539279
+   }
+  },
+  "EVR": {
+   "name": "Elavur",
+   "location": {
+    "latitude": 13.458796,
+    "longitude": 80.116102
+   }
+  },
+  "GDF": {
+   "name": "Gonu Dham Halt",
+   "location": {
+    "latitude": 25.16296,
+    "longitude": 86.985626
+   }
+  },
+  "GDHA": {
+   "name": "Godha Halt",
+   "location": {
+    "latitude": 28.05289,
+    "longitude": 78.18218
+   }
+  },
+  "GEBL": {
+   "name": "Gorebal",
+   "location": {
+    "latitude": 15.686139,
+    "longitude": 76.741562
+   }
+  },
+  "GGDA": {
+   "name": "Gharghoda Jn",
+   "location": {
+    "latitude": 22.169542,
+    "longitude": 83.325736
+   }
+  },
+  "GGS": {
+   "name": "Ghughus",
+   "location": {
+    "latitude": 19.942964,
+    "longitude": 79.114008
+   }
+  },
+  "GHZ": {
+   "name": "Garhara Halt",
+   "location": {
+    "latitude": 25.436968,
+    "longitude": 86.006162
+   }
+  },
+  "GJMB": {
+   "name": "Ganj Muradabad Halt",
+   "location": {
+    "latitude": 26.957918,
+    "longitude": 80.187295
+   }
+  },
+  "GJWL": {
+   "name": "Gajwel",
+   "location": {
+    "latitude": 17.860208,
+    "longitude": 78.667389
+   }
+  },
+  "GLCN": {
+   "name": "Gugalwa Kirtan Halt",
+   "location": {
+    "latitude": 28.540606,
+    "longitude": 75.600628
+   }
+  },
+  "GMDP": {
+   "name": "Gram Dadpur Halt",
+   "location": {
+    "latitude": 23.115549,
+    "longitude": 87.998545
+   }
+  },
+  "GNBA": {
+   "name": "Gaon Baroda",
+   "location": {
+    "latitude": 29.431391,
+    "longitude": 76.204972
+   }
+  },
+  "GOG": {
+   "name": "Ghorghat Halt",
+   "location": {
+    "latitude": 25.242846,
+    "longitude": 86.627227
+   }
+  },
+  "GPNB": {
+   "name": "Gopinathpur Nilgiri",
+   "location": {
+    "latitude": 21.481535,
+    "longitude": 86.785758
+   }
+  },
+  "GPP": {
+   "name": "Gop Jam",
+   "location": {
+    "latitude": 22.053047,
+    "longitude": 69.908394
+   }
+  },
+  "GTHT": {
+   "name": "Ghataro Halt",
+   "location": {
+    "latitude": 25.825021,
+    "longitude": 85.193955
+   }
+  },
+  "GUIK": {
+   "name": "Guntakoduru Halt",
+   "location": {
+    "latitude": 16.456844,
+    "longitude": 81.077076
+   }
+  },
+  "GUS": {
+   "name": "Ghumasan",
+   "location": {
+    "latitude": 23.350787,
+    "longitude": 72.460324
+   }
+  },
+  "GVV": {
+   "name": "Galvav",
+   "location": {
+    "latitude": 21.487346,
+    "longitude": 70.197248
+   }
+  },
+  "GWSP": {
+   "name": "Goindwal Sahib",
+   "location": {
+    "latitude": 31.370958,
+    "longitude": 75.110196
+   }
+  },
+  "GYZ": {
+   "name": "Gypsum Halt",
+   "location": {
+    "latitude": 25.845735,
+    "longitude": 71.498496
+   }
+  },
+  "GZLE": {
+   "name": "Gazulapalli",
+   "location": {
+    "latitude": 15.430491,
+    "longitude": 78.600095
+   }
+  },
+  "HAO": {
+   "name": "Hastavaramu",
+   "location": {
+    "latitude": 14.218839,
+    "longitude": 79.122112
+   }
+  },
+  "HATB": {
+   "name": "Hatibari",
+   "location": {
+    "latitude": 21.321941,
+    "longitude": 84.103091
+   }
+  },
+  "HBSH": {
+   "name": "Hasan Bazar Station Halt",
+   "location": {
+    "latitude": 25.266921,
+    "longitude": 84.349994
+   }
+  },
+  "HHAL": {
+   "name": "Hehal",
+   "location": {
+    "latitude": 23.582759,
+    "longitude": 85.465371
+   }
+  },
+  "HMMR": {
+   "name": "Hamarapur",
+   "location": {
+    "latitude": 18.783821,
+    "longitude": 73.079203
+   }
+  },
+  "HRCF": {
+   "name": "RCF Halt",
+   "location": {
+    "latitude": 31.325944,
+    "longitude": 75.342199
+   }
+  },
+  "HRSG": {
+   "name": "Harsingra Halt",
+   "location": {
+    "latitude": 25.040891,
+    "longitude": 85.231956
+   }
+  },
+  "IANG": {
+   "name": "Indira Nagar",
+   "location": {
+    "latitude": 23.16981,
+    "longitude": 70.741574
+   }
+  },
+  "IDM": {
+   "name": "Indamau Halt",
+   "location": {
+    "latitude": 26.330935,
+    "longitude": 80.741172
+   }
+  },
+  "IIG": {
+   "name": "Ingur",
+   "location": {
+    "latitude": 11.224888,
+    "longitude": 77.587133
+   }
+  },
+  "IKRA": {
+   "name": "Ikra Halt",
+   "location": {
+    "latitude": 23.699974,
+    "longitude": 87.115069
+   }
+  },
+  "ILU": {
+   "name": "Illoo",
+   "location": {
+    "latitude": 23.318154,
+    "longitude": 85.865312
+   }
+  },
+  "IPT": {
+   "name": "Ichchiputtur",
+   "location": {
+    "latitude": 13.133048,
+    "longitude": 79.638807
+   }
+  },
+  "JASH": {
+   "name": "Jorashankh Halt",
+   "location": {
+    "latitude": 24.292436,
+    "longitude": 86.145052
+   }
+  },
+  "JDHH": {
+   "name": "Jandhera Halt",
+   "location": {
+    "latitude": 29.861705,
+    "longitude": 77.484433
+   }
+  },
+  "JDPT": {
+   "name": "Jagdishpur",
+   "location": {
+    "latitude": 25.120655,
+    "longitude": 86.990441
+   }
+  },
+  "JED": {
+   "name": "Jadramakunti",
+   "location": {
+    "latitude": 16.28287,
+    "longitude": 75.838156
+   }
+  },
+  "JGJ": {
+   "name": "Jagesharganj",
+   "location": {
+    "latitude": 26.006387,
+    "longitude": 81.960721
+   }
+  },
+  "JILO": {
+   "name": "Jhilo",
+   "location": {
+    "latitude": 27.848479,
+    "longitude": 75.885315
+   }
+  },
+  "JJBR": {
+   "name": "Jhanjharpur Bazar Halt",
+   "location": {
+    "latitude": 26.26096,
+    "longitude": 86.283217
+   }
+  },
+  "JKMH": {
+   "name": "Jharkhand Mahadev Halt",
+   "location": {
+    "latitude": 25.295282,
+    "longitude": 84.379624
+   }
+  },
+  "JKPD": {
+   "name": "Janakadeipur Halt",
+   "location": {
+    "latitude": 19.889875,
+    "longitude": 85.819079
+   }
+  },
+  "JKTP": {
+   "name": "Jukal",
+   "location": {
+    "latitude": 17.207534,
+    "longitude": 78.302592
+   }
+  },
+  "JNDD": {
+   "name": "Jnandas Kandra",
+   "location": {
+    "latitude": 23.739485,
+    "longitude": 87.969212
+   }
+  },
+  "JNI": {
+   "name": "Jainti",
+   "location": {
+    "latitude": 26.699308,
+    "longitude": 89.612651
+   }
+  },
+  "JPAH": {
+   "name": "Jagdishpur Halt",
+   "location": {
+    "latitude": 26.153885,
+    "longitude": 86.122899
+   }
+  },
+  "JQSG": {
+   "name": "Kymore",
+   "location": {
+    "latitude": 24.056453,
+    "longitude": 80.611317
+   }
+  },
+  "JRGT": {
+   "name": "Jirighat",
+   "location": {
+    "latitude": 24.803894,
+    "longitude": 93.107482
+   }
+  },
+  "JRH": {
+   "name": "Jugpura Halt",
+   "location": {
+    "latitude": 21.668917,
+    "longitude": 86.912769
+   }
+  },
+  "JYKN": {
+   "name": "Jaitpur Kalan",
+   "location": {
+    "latitude": 26.834972,
+    "longitude": 78.71044
+   }
+  },
+  "JZR": {
+   "name": "Joranda Road",
+   "location": {
+    "latitude": 20.622432,
+    "longitude": 85.642096
+   }
+  },
+  "KAGA": {
+   "name": "Kurhagada",
+   "location": {
+    "latitude": 24.198572,
+    "longitude": 85.285962
+   }
+  },
+  "KAHL": {
+   "name": "Karhal",
+   "location": {
+    "latitude": 27.013408,
+    "longitude": 78.935915
+   }
+  },
+  "KAJR": {
+   "name": "Kanjara",
+   "location": {
+    "latitude": 19.603871,
+    "longitude": 77.210373
+   }
+  },
+  "KALM": {
+   "name": "Kalamb",
+   "location": {
+    "latitude": 20.434649,
+    "longitude": 78.336936
+   }
+  },
+  "KANR": {
+   "name": "Kuknoor",
+   "location": {
+    "latitude": 15.484629,
+    "longitude": 75.988428
+   }
+  },
+  "KARAPA": {
+   "name": "Karapa Halt",
+   "location": {
+    "latitude": 16.906184,
+    "longitude": 82.168728
+   }
+  },
+  "KARJ": {
+   "name": "Karjhausa",
+   "location": {
+    "latitude": 24.769449,
+    "longitude": 86.818392
+   }
+  },
+  "KCHP": {
+   "name": "Korichappar",
+   "location": {
+    "latitude": 22.221576,
+    "longitude": 83.333026
+   }
+  },
+  "KDAA": {
+   "name": "Kada",
+   "location": {
+    "latitude": 18.902656,
+    "longitude": 75.087471
+   }
+  },
+  "KDKL": {
+   "name": "Kodakandla",
+   "location": {
+    "latitude": 17.870444,
+    "longitude": 78.759508
+   }
+  },
+  "KDRA": {
+   "name": "Kadampura Halt",
+   "location": {
+    "latitude": 26.170967,
+    "longitude": 86.625201
+   }
+  },
+  "KDW": {
+   "name": "Kheduli",
+   "location": {
+    "latitude": 26.758979,
+    "longitude": 74.014105
+   }
+  },
+  "KET": {
+   "name": "Kajri",
+   "location": {
+    "latitude": 24.090889,
+    "longitude": 84.071795
+   }
+  },
+  "KFX": {
+   "name": "Kochewahi Halt",
+   "location": {
+    "latitude": 21.787954,
+    "longitude": 79.930099
+   }
+  },
+  "KG": {
+   "name": "Kargaon Halt",
+   "location": {
+    "latitude": 20.800924,
+    "longitude": 79.413089
+   }
+  },
+  "KGBP": {
+   "name": "Khongsang",
+   "location": {
+    "latitude": 24.836018,
+    "longitude": 93.487077
+   }
+  },
+  "KGV": {
+   "name": "Konagavalli Halt",
+   "location": {
+    "latitude": 14.02616,
+    "longitude": 75.494705
+   }
+  },
+  "KHHA": {
+   "name": "Kachhiyana Halt",
+   "location": {
+    "latitude": 25.136625,
+    "longitude": 85.99617
+   }
+  },
+  "KHSP": {
+   "name": "Bakothi Khas",
+   "location": {
+    "latitude": 26.882912,
+    "longitude": 80.036198
+   }
+  },
+  "KHUR": {
+   "name": "Kharuara Halt",
+   "location": {
+    "latitude": 25.407972,
+    "longitude": 85.545181
+   }
+  },
+  "KHUT": {
+   "name": "Khuntla",
+   "location": {
+    "latitude": 26.516039,
+    "longitude": 76.658991
+   }
+  },
+  "KJC": {
+   "name": "Kasganj City",
+   "location": {
+    "latitude": 27.82891,
+    "longitude": 78.677195
+   }
+  },
+  "KKBA": {
+   "name": "Kakbara Halt",
+   "location": {
+    "latitude": 24.841288,
+    "longitude": 86.872328
+   }
+  },
+  "KKDP": {
+   "name": "Kakdwip",
+   "location": {
+    "latitude": 21.87992,
+    "longitude": 88.194115
+   }
+  },
+  "KKGA": {
+   "name": "Kunkalaguntla",
+   "location": {
+    "latitude": 16.293979,
+    "longitude": 79.904874
+   }
+  },
+  "KKNR": {
+   "name": "Kamakhya Nagar",
+   "location": {
+    "latitude": 20.924409,
+    "longitude": 85.538475
+   }
+  },
+  "KKRE": {
+   "name": "Khukrana",
+   "location": {
+    "latitude": 29.400279,
+    "longitude": 76.907028
+   }
+  },
+  "KLAG": {
+   "name": "Kamalanga",
+   "location": {
+    "latitude": 20.878748,
+    "longitude": 85.264301
+   }
+  },
+  "KLR": {
+   "name": "Kolar",
+   "location": {
+    "latitude": 13.124037,
+    "longitude": 78.13245
+   }
+  },
+  "KLVR": {
+   "name": "Kolvihir",
+   "location": {
+    "latitude": 21.255238,
+    "longitude": 77.836002
+   }
+  },
+  "KMBH": {
+   "name": "Kamlabad Barhauli Halt",
+   "location": {
+    "latitude": 26.952436,
+    "longitude": 80.930219
+   }
+  },
+  "KMOA": {
+   "name": "Komali",
+   "location": {
+    "latitude": 14.932218,
+    "longitude": 77.933117
+   }
+  },
+  "KNAG": {
+   "name": "Kanaji Halt",
+   "location": {
+    "latitude": 17.91287,
+    "longitude": 77.308645
+   }
+  },
+  "KNDK": {
+   "name": "Khandi Halt",
+   "location": {
+    "latitude": 25.952399,
+    "longitude": 73.060578
+   }
+  },
+  "KNRD": {
+   "name": "Kotnath Road",
+   "location": {
+    "latitude": 21.519447,
+    "longitude": 70.048916
+   }
+  },
+  "KOLV": {
+   "name": "Kolvada",
+   "location": {
+    "latitude": 23.271182,
+    "longitude": 72.612272
+   }
+  },
+  "KPHM": {
+   "name": "Kushalpur Harnaha Halt",
+   "location": {
+    "latitude": 25.570304,
+    "longitude": 84.097378
+   }
+  },
+  "KRHD": {
+   "name": "Karahdih Halt",
+   "location": {
+    "latitude": 25.070964,
+    "longitude": 85.433625
+   }
+  },
+  "KRIR": {
+   "name": "Khari Rohar Road",
+   "location": {
+    "latitude": 23.068405,
+    "longitude": 70.16602
+   }
+  },
+  "KSLL": {
+   "name": "Khasoli",
+   "location": {
+    "latitude": 28.270571,
+    "longitude": 75.012368
+   }
+  },
+  "KSLP": {
+   "name": "Kushalpura Halt",
+   "location": {
+    "latitude": 28.478617,
+    "longitude": 75.769945
+   }
+  },
+  "KTKI": {
+   "name": "Kuttakudi Halt",
+   "location": {
+    "latitude": 11.59164,
+    "longitude": 79.154107
+   }
+  },
+  "KULA": {
+   "name": "Kulasekhara",
+   "location": {
+    "latitude": 12.896319,
+    "longitude": 74.886081
+   }
+  },
+  "KUSI": {
+   "name": "Kunsi",
+   "location": {
+    "latitude": 16.441415,
+    "longitude": 77.360337
+   }
+  },
+  "KVBD": {
+   "name": "Kavi",
+   "location": {
+    "latitude": 22.192524,
+    "longitude": 72.630319
+   }
+  },
+  "KXRA": {
+   "name": "Kuria Halt",
+   "location": {
+    "latitude": 26.4623,
+    "longitude": 85.010595
+   }
+  },
+  "KYB": {
+   "name": "Kaiyar Halt",
+   "location": {
+    "latitude": 23.121477,
+    "longitude": 87.772096
+   }
+  },
+  "LBNG": {
+   "name": "Laxmipur Bhorang Halt",
+   "location": {
+    "latitude": 25.290507,
+    "longitude": 87.375815
+   }
+  },
+  "LDVD": {
+   "name": "Laddivadi Halt",
+   "location": {
+    "latitude": 11.171053,
+    "longitude": 78.169412
+   }
+  },
+  "LIKA": {
+   "name": "Laikera",
+   "location": {
+    "latitude": 21.992652,
+    "longitude": 83.831808
+   }
+  },
+  "LKPE": {
+   "name": "Lekhapani",
+   "location": {
+    "latitude": 27.319939,
+    "longitude": 95.819788
+   }
+  },
+  "LLST": {
+   "name": "Lalsot",
+   "location": {
+    "latitude": 26.549442,
+    "longitude": 76.355028
+   }
+  },
+  "LLTG": {
+   "name": "Lalitagiri",
+   "location": {
+    "latitude": 20.599794,
+    "longitude": 86.286145
+   }
+  },
+  "LNBI": {
+   "name": "Linganabandi",
+   "location": {
+    "latitude": 15.700874,
+    "longitude": 76.159701
+   }
+  },
+  "LSMP": {
+   "name": "Lakshmapur",
+   "location": {
+    "latitude": 18.124877,
+    "longitude": 78.367772
+   }
+  },
+  "LUBA": {
+   "name": "Lachhubigha Halt",
+   "location": {
+    "latitude": 25.368044,
+    "longitude": 85.341071
+   }
+  },
+  "MAAL": {
+   "name": "Aditya Aluminium",
+   "location": {
+    "latitude": 21.735998,
+    "longitude": 84.062913
+   }
+  },
+  "MALX": {
+   "name": "Maliya Miyana",
+   "location": {
+    "latitude": 23.103894,
+    "longitude": 70.75517
+   }
+  },
+  "MAPI": {
+   "name": "Muktaposi",
+   "location": {
+    "latitude": 20.939749,
+    "longitude": 85.422493
+   }
+  },
+  "MAYP": {
+   "name": "Mayapur",
+   "location": {
+    "latitude": 22.86894,
+    "longitude": 87.867317
+   }
+  },
+  "MBBC": {
+   "name": "MNGT Byepass",
+   "location": {
+    "latitude": 12.352839,
+    "longitude": 76.629217
+   }
+  },
+  "MDAK": {
+   "name": "Medak",
+   "location": {
+    "latitude": 18.060642,
+    "longitude": 78.28253
+   }
+  },
+  "MDHL": {
+   "name": "Maridhal",
+   "location": {
+    "latitude": 27.539366,
+    "longitude": 94.594589
+   }
+  },
+  "MDVH": {
+   "name": "Mandar Vidyapith Halt",
+   "location": {
+    "latitude": 24.833967,
+    "longitude": 87.020157
+   }
+  },
+  "MDWI": {
+   "name": "Mandawari",
+   "location": {
+    "latitude": 26.473863,
+    "longitude": 76.425408
+   }
+  },
+  "MEGB": {
+   "name": "Mehgaon",
+   "location": {
+    "latitude": 24.002867,
+    "longitude": 80.513111
+   }
+  },
+  "MFH": {
+   "name": "Mahrauli",
+   "location": {
+    "latitude": 28.6739,
+    "longitude": 77.488196
+   }
+  },
+  "MFSJ": {
+   "name": "Sardega",
+   "location": {
+    "latitude": 22.069499,
+    "longitude": 83.716112
+   }
+  },
+  "MGAB": {
+   "name": "Morgram",
+   "location": {
+    "latitude": 24.304981,
+    "longitude": 88.021638
+   }
+  },
+  "MGHP": {
+   "name": "Meghpur",
+   "location": {
+    "latitude": 21.492702,
+    "longitude": 70.270131
+   }
+  },
+  "MGNW": {
+   "name": "Mahgawan",
+   "location": {
+    "latitude": 25.818955,
+    "longitude": 82.696443
+   }
+  },
+  "MHNR": {
+   "name": "Mahesh Nagar Halt",
+   "location": {
+    "latitude": 25.872991,
+    "longitude": 72.72911
+   }
+  },
+  "MIKD": {
+   "name": "Mahikhand Halt",
+   "location": {
+    "latitude": 25.744571,
+    "longitude": 87.029535
+   }
+  },
+  "MKGD": {
+   "name": "Manikagoda",
+   "location": {
+    "latitude": 20.169491,
+    "longitude": 85.222817
+   }
+  },
+  "MKHI": {
+   "name": "Makhi",
+   "location": {
+    "latitude": 26.642272,
+    "longitude": 80.469826
+   }
+  },
+  "MKND": {
+   "name": "Mankhurd",
+   "location": {
+    "latitude": 19.04836,
+    "longitude": 72.932262
+   }
+  },
+  "MKTL": {
+   "name": "Makthal",
+   "location": {
+    "latitude": 16.529479,
+    "longitude": 77.518938
+   }
+  },
+  "MKZ": {
+   "name": "Makhepar Road Halt",
+   "location": {
+    "latitude": 21.612932,
+    "longitude": 79.67608
+   }
+  },
+  "MNBD": {
+   "name": "Moinarband",
+   "location": {
+    "latitude": 24.85359,
+    "longitude": 92.833917
+   }
+  },
+  "MNDK": {
+   "name": "Maganoor",
+   "location": {
+    "latitude": 16.46664,
+    "longitude": 77.421908
+   }
+  },
+  "MNGL": {
+   "name": "Mangli Halt",
+   "location": {
+    "latitude": 20.650908,
+    "longitude": 79.659723
+   }
+  },
+  "MNJR": {
+   "name": "Manjhlepur Halt",
+   "location": {
+    "latitude": 25.969309,
+    "longitude": 81.217799
+   }
+  },
+  "MNMA": {
+   "name": "Mandan Mishra Halt",
+   "location": {
+    "latitude": 26.214124,
+    "longitude": 86.185201
+   }
+  },
+  "MNMP": {
+   "name": "Mannampandal",
+   "location": {
+    "latitude": 11.099094,
+    "longitude": 79.689052
+   }
+  },
+  "MOH": {
+   "name": "Mohishila",
+   "location": {
+    "latitude": 23.66293,
+    "longitude": 86.971359
+   }
+  },
+  "MPLY": {
+   "name": "Meppuliyur",
+   "location": {
+    "latitude": 11.649781,
+    "longitude": 79.310111
+   }
+  },
+  "MPM": {
+   "name": "Marripalem Halt",
+   "location": {
+    "latitude": 17.736094,
+    "longitude": 83.252775
+   }
+  },
+  "MPML": {
+   "name": "Mohapanimal Halt",
+   "location": {
+    "latitude": 21.783762,
+    "longitude": 78.917607
+   }
+  },
+  "MQW": {
+   "name": "Mallannagar Halt",
+   "location": {
+    "latitude": 28.097843,
+    "longitude": 79.186518
+   }
+  },
+  "MSGR": {
+   "name": "Marshaghai Road",
+   "location": {
+    "latitude": 20.450972,
+    "longitude": 86.466709
+   }
+  },
+  "MSKT": {
+   "name": "Martyr Captain Sunil Kumar Choudhary Kathua",
+   "location": {
+    "latitude": 32.397921,
+    "longitude": 75.551266
+   }
+  },
+  "MSLU": {
+   "name": "Malselu",
+   "location": {
+    "latitude": 19.867556,
+    "longitude": 77.122753
+   }
+  },
+  "MTBH": {
+   "name": "Mahatbania Halt",
+   "location": {
+    "latitude": 25.548696,
+    "longitude": 84.602406
+   }
+  },
+  "MTER": {
+   "name": "Methi Tikur Halt",
+   "location": {
+    "latitude": 26.69085,
+    "longitude": 80.428442
+   }
+  },
+  "MTIP": {
+   "name": "Mathnashipur",
+   "location": {
+    "latitude": 23.101796,
+    "longitude": 87.964796
+   }
+  },
+  "MTKH": {
+   "name": "Madathukulam Halt",
+   "location": {
+    "latitude": 10.556084,
+    "longitude": 77.363795
+   }
+  },
+  "MTLP": {
+   "name": "Mithila Deep Halt",
+   "location": {
+    "latitude": 26.23694,
+    "longitude": 86.312212
+   }
+  },
+  "MUN": {
+   "name": "Mana",
+   "location": {
+    "latitude": 20.761261,
+    "longitude": 77.468444
+   }
+  },
+  "MUVA": {
+   "name": "Mahuawa Khurd",
+   "location": {
+    "latitude": 26.858266,
+    "longitude": 83.601777
+   }
+  },
+  "MVM": {
+   "name": "Mayavaram Town",
+   "location": {
+    "latitude": 11.088671,
+    "longitude": 79.646462
+   }
+  },
+  "MVR": {
+   "name": "Manavadar",
+   "location": {
+    "latitude": 21.487631,
+    "longitude": 70.128327
+   }
+  },
+  "MYHH": {
+   "name": "Mothala Halt",
+   "location": {
+    "latitude": 23.198029,
+    "longitude": 69.137382
+   }
+  },
+  "MYN": {
+   "name": "Miyana",
+   "location": {
+    "latitude": 24.857213,
+    "longitude": 77.473412
+   }
+  },
+  "MYZ": {
+   "name": "Mohana",
+   "location": {
+    "latitude": 25.897561,
+    "longitude": 77.762972
+   }
+  },
+  "MZRA": {
+   "name": "Mirza",
+   "location": {
+    "latitude": 26.072948,
+    "longitude": 91.518152
+   }
+  },
+  "NAKD": {
+   "name": "Naykdih Halt",
+   "location": {
+    "latitude": 25.831127,
+    "longitude": 83.452007
+   }
+  },
+  "NBRL": {
+   "name": "Nani Baral",
+   "location": {
+    "latitude": 23.055979,
+    "longitude": 70.695629
+   }
+  },
+  "NCRM": {
+   "name": "Nacharam",
+   "location": {
+    "latitude": 17.832416,
+    "longitude": 78.525202
+   }
+  },
+  "NDAM": {
+   "name": "Nadigam",
+   "location": {
+    "latitude": 34.069162,
+    "longitude": 74.661738
+   }
+  },
+  "NDLH": {
+   "name": "Nandlali Halt",
+   "location": {
+    "latitude": 25.929154,
+    "longitude": 86.593566
+   }
+  },
+  "NE": {
+   "name": "Neri",
+   "location": {
+    "latitude": 27.688265,
+    "longitude": 80.394537
+   }
+  },
+  "NEE": {
+   "name": "Nema Halt",
+   "location": {
+    "latitude": 25.408952,
+    "longitude": 85.072191
+   }
+  },
+  "NER": {
+   "name": "Ner Halt",
+   "location": {
+    "latitude": 25.03696,
+    "longitude": 84.972803
+   }
+  },
+  "NEUA": {
+   "name": "Nemua Halt",
+   "location": {
+    "latitude": 26.257918,
+    "longitude": 86.387315
+   }
+  },
+  "NGIM": {
+   "name": "Nagari Gram Halt",
+   "location": {
+    "latitude": 25.34402,
+    "longitude": 84.456123
+   }
+  },
+  "NGJA": {
+   "name": "Narayanappavalasa Halt",
+   "location": {
+    "latitude": 18.549297,
+    "longitude": 83.306135
+   }
+  },
+  "NIT": {
+   "name": "Naikot",
+   "location": {
+    "latitude": 27.340553,
+    "longitude": 83.389702
+   }
+  },
+  "NLO": {
+   "name": "Nangal Pathani Halt",
+   "location": {
+    "latitude": 28.364929,
+    "longitude": 76.497157
+   }
+  },
+  "NLPI": {
+   "name": "Nemalipuri",
+   "location": {
+    "latitude": 16.425237,
+    "longitude": 79.933551
+   }
+  },
+  "NLSF": {
+   "name": "Niyalishpara",
+   "location": {
+    "latitude": 24.125143,
+    "longitude": 88.236326
+   }
+  },
+  "NNV": {
+   "name": "Nanwara",
+   "location": {
+    "latitude": 24.019725,
+    "longitude": 80.539445
+   }
+  },
+  "NPBR": {
+   "name": "Narayanpur Bazar",
+   "location": {
+    "latitude": 25.196597,
+    "longitude": 83.019177
+   }
+  },
+  "NRMH": {
+   "name": "Naya Raipur",
+   "location": {
+    "latitude": 21.217716,
+    "longitude": 81.802151
+   }
+  },
+  "NRPM": {
+   "name": "Narayanpur Murli Halt",
+   "location": {
+    "latitude": 26.301966,
+    "longitude": 86.795217
+   }
+  },
+  "NUGN": {
+   "name": "Nuagaon",
+   "location": {
+    "latitude": 20.364265,
+    "longitude": 86.560667
+   }
+  },
+  "NUIH": {
+   "name": "Neuri Halt",
+   "location": {
+    "latitude": 26.001212,
+    "longitude": 86.192038
+   }
+  },
+  "NWSI": {
+   "name": "Nawalsahi Halt",
+   "location": {
+    "latitude": 24.42762,
+    "longitude": 85.765644
+   }
+  },
+  "NX": {
+   "name": "Nal",
+   "location": {
+    "latitude": 28.038098,
+    "longitude": 73.216419
+   }
+  },
+  "NXNR": {
+   "name": "Nuagaon Road",
+   "location": {
+    "latitude": 20.244791,
+    "longitude": 84.967879
+   }
+  },
+  "NZH": {
+   "name": "Nidaghatta Halt",
+   "location": {
+    "latitude": 12.626235,
+    "longitude": 77.089331
+   }
+  },
+  "ODE": {
+   "name": "Od",
+   "location": {
+    "latitude": 22.657257,
+    "longitude": 73.084599
+   }
+  },
+  "OHAN": {
+   "name": "Ohan",
+   "location": {
+    "latitude": 25.082284,
+    "longitude": 81.045258
+   }
+  },
+  "OMDC": {
+   "name": "OMDC",
+   "location": {
+    "latitude": 22.103116,
+    "longitude": 85.416957
+   }
+  },
+  "ORK": {
+   "name": "Orki Halt",
+   "location": {
+    "latitude": 30.09406,
+    "longitude": 73.892219
+   }
+  },
+  "PATR": {
+   "name": "Paramjeevar Tarajeevar",
+   "location": {
+    "latitude": 26.279906,
+    "longitude": 85.461649
+   }
+  },
+  "PBMB": {
+   "name": "Pamban",
+   "location": {
+    "latitude": 9.278055,
+    "longitude": 79.22292
+   }
+  },
+  "PCTM": {
+   "name": "Puduchatram Halt",
+   "location": {
+    "latitude": 11.385743,
+    "longitude": 78.185826
+   }
+  },
+  "PDPR": {
+   "name": "Purandarpur",
+   "location": {
+    "latitude": 27.18392,
+    "longitude": 83.32825
+   }
+  },
+  "PHPH": {
+   "name": "Phoop",
+   "location": {
+    "latitude": 26.655836,
+    "longitude": 78.881495
+   }
+  },
+  "PJH": {
+   "name": "Pir Jhalar",
+   "location": {
+    "latitude": 23.041919,
+    "longitude": 75.475666
+   }
+  },
+  "PJPT": {
+   "name": "Prajapati Halt",
+   "location": {
+    "latitude": 26.816822,
+    "longitude": 84.502412
+   }
+  },
+  "PJY": {
+   "name": "Parjani Halt",
+   "location": {
+    "latitude": 26.577279,
+    "longitude": 79.68244
+   }
+  },
+  "PKJ": {
+   "name": "Pakhajan",
+   "location": {
+    "latitude": 21.798622,
+    "longitude": 72.728654
+   }
+  },
+  "PLTN": {
+   "name": "Phaltan",
+   "location": {
+    "latitude": 18.008697,
+    "longitude": 74.415341
+   }
+  },
+  "PMAR": {
+   "name": "Adhunik Metallics",
+   "location": {
+    "latitude": 22.311795,
+    "longitude": 84.772374
+   }
+  },
+  "PNBM": {
+   "name": "Panamburu",
+   "location": {
+    "latitude": 12.944295,
+    "longitude": 74.807241
+   }
+  },
+  "PNKD": {
+   "name": "Panki Dham",
+   "location": {
+    "latitude": 26.45981,
+    "longitude": 80.238172
+   }
+  },
+  "PNO": {
+   "name": "Pandu",
+   "location": {
+    "latitude": 26.171942,
+    "longitude": 91.68658
+   }
+  },
+  "PNRD": {
+   "name": "Pauni Road",
+   "location": {
+    "latitude": 20.747718,
+    "longitude": 79.554009
+   }
+  },
+  "PNVA": {
+   "name": "Parannavalasa Halt",
+   "location": {
+    "latitude": 18.543847,
+    "longitude": 83.252074
+   }
+  },
+  "PRBG": {
+   "name": "Pratapbagh Halt",
+   "location": {
+    "latitude": 21.522939,
+    "longitude": 80.204618
+   }
+  },
+  "PRBR": {
+   "name": "Parsa Basuari Halt",
+   "location": {
+    "latitude": 26.293948,
+    "longitude": 86.513217
+   }
+  },
+  "PRJG": {
+   "name": "Parjang",
+   "location": {
+    "latitude": 20.91462,
+    "longitude": 85.325904
+   }
+  },
+  "PRKR": {
+   "name": "Periyakottai",
+   "location": {
+    "latitude": 10.121448,
+    "longitude": 78.873322
+   }
+  },
+  "PRTR": {
+   "name": "Putarra Halt",
+   "location": {
+    "latitude": 22.556291,
+    "longitude": 80.014083
+   }
+  },
+  "PRYR": {
+   "name": "Poraiyar",
+   "location": {
+    "latitude": 11.028829,
+    "longitude": 79.83159
+   }
+  },
+  "PSG": {
+   "name": "Phursungi",
+   "location": {
+    "latitude": 18.457027,
+    "longitude": 74.002186
+   }
+  },
+  "PUNA": {
+   "name": "Pauniya Halt",
+   "location": {
+    "latitude": 21.727933,
+    "longitude": 79.751722
+   }
+  },
+  "PWKP": {
+   "name": "Pawani Kamarpur Halt",
+   "location": {
+    "latitude": 25.527683,
+    "longitude": 83.935541
+   }
+  },
+  "PYGA": {
+   "name": "Puliyamangalam",
+   "location": {
+    "latitude": 13.082786,
+    "longitude": 79.685105
+   }
+  },
+  "PYJE": {
+   "name": "Poyanje",
+   "location": {
+    "latitude": 18.943315,
+    "longitude": 73.194704
+   }
+  },
+  "QSBA": {
+   "name": "Kasba",
+   "location": {
+    "latitude": 23.739883,
+    "longitude": 91.155264
+   }
+  },
+  "RAAS": {
+   "name": "Raas",
+   "location": {
+    "latitude": 26.299666,
+    "longitude": 74.17835
+   }
+  },
+  "RBQ": {
+   "name": "Ram Bishanpur Halt",
+   "location": {
+    "latitude": 26.302378,
+    "longitude": 86.858563
+   }
+  },
+  "RDBR": {
+   "name": "Randia Baudpur",
+   "location": {
+    "latitude": 21.063071,
+    "longitude": 86.463098
+   }
+  },
+  "RDHR": {
+   "name": "Riddhapur",
+   "location": {
+    "latitude": 21.234164,
+    "longitude": 77.806531
+   }
+  },
+  "RDR": {
+   "name": "Radhanagar",
+   "location": {
+    "latitude": 23.683528,
+    "longitude": 86.858705
+   }
+  },
+  "RGMA": {
+   "name": "Rangamatia",
+   "location": {
+    "latitude": 20.912303,
+    "longitude": 85.631165
+   }
+  },
+  "RHBH": {
+   "name": "Rakesh Bagh Halt",
+   "location": {
+    "latitude": 24.409273,
+    "longitude": 85.891132
+   }
+  },
+  "RIBP": {
+   "name": "Ramakunda Halt",
+   "location": {
+    "latitude": 23.857852,
+    "longitude": 86.193684
+   }
+  },
+  "RKRI": {
+   "name": "Rao Khedi",
+   "location": {
+    "latitude": 23.862022,
+    "longitude": 77.967306
+   }
+  },
+  "RKS": {
+   "name": "Sarai Rani",
+   "location": {
+    "latitude": 26.000943,
+    "longitude": 83.099186
+   }
+  },
+  "RLPL": {
+   "name": "Rama Lingaye Palle",
+   "location": {
+    "latitude": 15.310304,
+    "longitude": 77.616578
+   }
+  },
+  "RMGJ": {
+   "name": "Ramganj Halt",
+   "location": {
+    "latitude": 26.110927,
+    "longitude": 82.030631
+   }
+  },
+  "RNB": {
+   "name": "Ranpura",
+   "location": {
+    "latitude": 26.664938,
+    "longitude": 77.50361
+   }
+  },
+  "RNPO": {
+   "name": "Ranigaon",
+   "location": {
+    "latitude": 24.821613,
+    "longitude": 92.931105
+   }
+  },
+  "RNZ": {
+   "name": "Ramnagar Road",
+   "location": {
+    "latitude": 32.844762,
+    "longitude": 75.151442
+   }
+  },
+  "ROXY": {
+   "name": "Rakshi",
+   "location": {
+    "latitude": 22.008683,
+    "longitude": 85.083112
+   }
+  },
+  "ROY": {
+   "name": "Reoti",
+   "location": {
+    "latitude": 25.833953,
+    "longitude": 84.375206
+   }
+  },
+  "RPAA": {
+   "name": "Raparla Halt",
+   "location": {
+    "latitude": 15.620696,
+    "longitude": 80.170684
+   }
+  },
+  "RPAP": {
+   "name": "Ratnipora",
+   "location": {
+    "latitude": 33.928527,
+    "longitude": 74.955223
+   }
+  },
+  "RPCA": {
+   "name": "Rompicherala",
+   "location": {
+    "latitude": 16.238617,
+    "longitude": 79.895272
+   }
+  },
+  "RPT": {
+   "name": "Ranippettai",
+   "location": {
+    "latitude": 12.930597,
+    "longitude": 79.326452
+   }
+  },
+  "RTBA": {
+   "name": "Ramachandrapuram",
+   "location": {
+    "latitude": 16.836817,
+    "longitude": 82.041085
+   }
+  },
+  "RTS": {
+   "name": "Rehta Halt",
+   "location": {
+    "latitude": 28.428934,
+    "longitude": 80.801904
+   }
+  },
+  "RTW": {
+   "name": "Rahatwas",
+   "location": {
+    "latitude": 24.518301,
+    "longitude": 77.880708
+   }
+  },
+  "RVG": {
+   "name": "Revelganj",
+   "location": {
+    "latitude": 25.79916,
+    "longitude": 84.620383
+   }
+  },
+  "RXR": {
+   "name": "Rangapahar",
+   "location": {
+    "latitude": 25.833922,
+    "longitude": 93.665091
+   }
+  },
+  "SAHT": {
+   "name": "Samhuta Halt",
+   "location": {
+    "latitude": 25.121026,
+    "longitude": 84.157225
+   }
+  },
+  "SAME": {
+   "name": "Samudragarh",
+   "location": {
+    "latitude": 23.335947,
+    "longitude": 88.324754
+   }
+  },
+  "SAVR": {
+   "name": "Saravaram",
+   "location": {
+    "latitude": 17.530502,
+    "longitude": 80.573819
+   }
+  },
+  "SBBP": {
+   "name": "Sardar Ballabhbhai Patel Halt",
+   "location": {
+    "latitude": 26.466837,
+    "longitude": 86.386912
+   }
+  },
+  "SBGB": {
+   "name": "Sutei Badagan",
+   "location": {
+    "latitude": 21.489932,
+    "longitude": 86.854492
+   }
+  },
+  "SBX": {
+   "name": "Shahbazpur",
+   "location": {
+    "latitude": 24.804832,
+    "longitude": 92.237636
+   }
+  },
+  "SDJ": {
+   "name": "Sagardighi",
+   "location": {
+    "latitude": 24.290974,
+    "longitude": 88.092779
+   }
+  },
+  "SDMT": {
+   "name": "Semmandappatti Halt",
+   "location": {
+    "latitude": 11.791873,
+    "longitude": 78.026683
+   }
+  },
+  "SEK": {
+   "name": "Sheakhala",
+   "location": {
+    "latitude": 22.768099,
+    "longitude": 88.167727
+   }
+  },
+  "SGNL": {
+   "name": "Sanganahal",
+   "location": {
+    "latitude": 15.563217,
+    "longitude": 75.980664
+   }
+  },
+  "SGRP": {
+   "name": "Singhirampur Halt",
+   "location": {
+    "latitude": 27.2299,
+    "longitude": 79.640187
+   }
+  },
+  "SHDL": {
+   "name": "Shashidal",
+   "location": {
+    "latitude": 23.639362,
+    "longitude": 91.14658
+   }
+  },
+  "SHEI": {
+   "name": "Shendri",
+   "location": {
+    "latitude": 18.149381,
+    "longitude": 75.590339
+   }
+  },
+  "SHIT": {
+   "name": "Salhaitola Halt",
+   "location": {
+    "latitude": 20.491676,
+    "longitude": 81.076691
+   }
+  },
+  "SHKY": {
+   "name": "Saharsa Kacheri Halt",
+   "location": {
+    "latitude": 25.894962,
+    "longitude": 86.594198
+   }
+  },
+  "SICH": {
+   "name": "Shaheed Iswar Chowdhary Halt",
+   "location": {
+    "latitude": 24.807788,
+    "longitude": 85.028347
+   }
+  },
+  "SIJU": {
+   "name": "Siju",
+   "location": {
+    "latitude": 20.294259,
+    "longitude": 86.592039
+   }
+  },
+  "SIQ": {
+   "name": "Sarkoni",
+   "location": {
+    "latitude": 25.660957,
+    "longitude": 82.73963
+   }
+  },
+  "SIWN": {
+   "name": "Sigriyawan Halt",
+   "location": {
+    "latitude": 25.409333,
+    "longitude": 85.284444
+   }
+  },
+  "SKDA": {
+   "name": "Sukinda",
+   "location": {
+    "latitude": 20.974031,
+    "longitude": 85.901695
+   }
+  },
+  "SLNG": {
+   "name": "Sultanpur Gram Halt",
+   "location": {
+    "latitude": 25.387532,
+    "longitude": 85.318319
+   }
+  },
+  "SLNK": {
+   "name": "Taj Sultanpur",
+   "location": {
+    "latitude": 17.38182,
+    "longitude": 76.830469
+   }
+  },
+  "SLON": {
+   "name": "Salona",
+   "location": {
+    "latitude": 26.451583,
+    "longitude": 92.971899
+   }
+  },
+  "SLPH": {
+   "name": "Sulah H.P.",
+   "location": {
+    "latitude": 32.070861,
+    "longitude": 76.47728
+   }
+  },
+  "SLRP": {
+   "name": "Salarpur",
+   "location": {
+    "latitude": 26.755908,
+    "longitude": 82.053185
+   }
+  },
+  "SMAP": {
+   "name": "Shamnapur",
+   "location": {
+    "latitude": 18.109603,
+    "longitude": 78.325214
+   }
+  },
+  "SMBA": {
+   "name": "Shambhua",
+   "location": {
+    "latitude": 26.275827,
+    "longitude": 80.236202
+   }
+  },
+  "SNG": {
+   "name": "Sangavi",
+   "location": {
+    "latitude": 18.066055,
+    "longitude": 74.476625
+   }
+  },
+  "SNGM": {
+   "name": "Singaram",
+   "location": {
+    "latitude": 19.109867,
+    "longitude": 83.105099
+   }
+  },
+  "SNKN": {
+   "name": "Sunakhani",
+   "location": {
+    "latitude": 21.033523,
+    "longitude": 85.156812
+   }
+  },
+  "SPAK": {
+   "name": "Arniya Kalan Salempura",
+   "location": {
+    "latitude": 26.647235,
+    "longitude": 76.311583
+   }
+  },
+  "SPRH": {
+   "name": "Sadipur Halt",
+   "location": {
+    "latitude": 24.925672,
+    "longitude": 85.580183
+   }
+  },
+  "SQTL": {
+   "name": "Sontalai",
+   "location": {
+    "latitude": 22.612932,
+    "longitude": 77.951102
+   }
+  },
+  "SRDA": {
+   "name": "Saradiya",
+   "location": {
+    "latitude": 21.57424,
+    "longitude": 70.035225
+   }
+  },
+  "SRDW": {
+   "name": "Shrimad Dwarika Puri",
+   "location": {
+    "latitude": 27.355893,
+    "longitude": 79.532193
+   }
+  },
+  "SRVA": {
+   "name": "Shirva",
+   "location": {
+    "latitude": 23.027365,
+    "longitude": 70.191151
+   }
+  },
+  "SSCR": {
+   "name": "Sonachara",
+   "location": {
+    "latitude": 23.640018,
+    "longitude": 87.146946
+   }
+  },
+  "SSKI": {
+   "name": "Sarsoki",
+   "location": {
+    "latitude": 26.013161,
+    "longitude": 79.529176
+   }
+  },
+  "SSNT": {
+   "name": "Sirsa Nunthar Halt",
+   "location": {
+    "latitude": 24.471574,
+    "longitude": 86.825545
+   }
+  },
+  "STBR": {
+   "name": "Satberia Halt",
+   "location": {
+    "latitude": 23.047944,
+    "longitude": 88.791114
+   }
+  },
+  "SU": {
+   "name": "Surapur",
+   "location": {
+    "latitude": 26.495909,
+    "longitude": 82.595853
+   }
+  },
+  "SUDR": {
+   "name": "Sunderpur Halt",
+   "location": {
+    "latitude": 26.080053,
+    "longitude": 86.610779
+   }
+  },
+  "SUIR": {
+   "name": "Suraincha Halt",
+   "location": {
+    "latitude": 27.345906,
+    "longitude": 80.82832
+   }
+  },
+  "SUKP": {
+   "name": "Sukhpur",
+   "location": {
+    "latitude": 23.209654,
+    "longitude": 69.603485
+   }
+  },
+  "SVNI": {
+   "name": "Sivni",
+   "location": {
+    "latitude": 22.05378,
+    "longitude": 82.684032
+   }
+  },
+  "SVPH": {
+   "name": "Shivpur Halt",
+   "location": {
+    "latitude": 25.242964,
+    "longitude": 84.312251
+   }
+  },
+  "TCCS": {
+   "name": "Tantia Concrete",
+   "location": {
+    "latitude": 23.424084,
+    "longitude": 87.467444
+   }
+  },
+  "TDIP": {
+   "name": "Tadla Pusapalli",
+   "location": {
+    "latitude": 17.625861,
+    "longitude": 79.955062
+   }
+  },
+  "TEG": {
+   "name": "Trivediganj",
+   "location": {
+    "latitude": 26.656089,
+    "longitude": 81.298375
+   }
+  },
+  "TGBP": {
+   "name": "Thingou",
+   "location": {
+    "latitude": 24.766208,
+    "longitude": 93.384596
+   }
+  },
+  "TGI": {
+   "name": "Tungi Halt",
+   "location": {
+    "latitude": 25.171797,
+    "longitude": 85.526984
+   }
+  },
+  "TGRA": {
+   "name": "Tangaria",
+   "location": {
+    "latitude": 20.911953,
+    "longitude": 85.720243
+   }
+  },
+  "THAL": {
+   "name": "Thal",
+   "location": {
+    "latitude": 18.700348,
+    "longitude": 72.867687
+   }
+  },
+  "THAM": {
+   "name": "Tham",
+   "location": {
+    "latitude": 21.738984,
+    "longitude": 72.941316
+   }
+  },
+  "TKDR": {
+   "name": "Tirukkadaiyur",
+   "location": {
+    "latitude": 11.074337,
+    "longitude": 79.801517
+   }
+  },
+  "TOP": {
+   "name": "Tapasi",
+   "location": {
+    "latitude": 23.665116,
+    "longitude": 87.128441
+   }
+  },
+  "TPA": {
+   "name": "Taropa",
+   "location": {
+    "latitude": 21.851423,
+    "longitude": 73.436953
+   }
+  },
+  "TPNR": {
+   "name": "Transport Nagar",
+   "location": {
+    "latitude": 26.777485,
+    "longitude": 80.902358
+   }
+  },
+  "TQB": {
+   "name": "Tarangambadi",
+   "location": {
+    "latitude": 11.024487,
+    "longitude": 79.846579
+   }
+  },
+  "TRIH": {
+   "name": "Teneri Halt",
+   "location": {
+    "latitude": 25.310971,
+    "longitude": 85.024179
+   }
+  },
+  "TYD": {
+   "name": "Tillaiyadi",
+   "location": {
+    "latitude": 11.043788,
+    "longitude": 79.813527
+   }
+  },
+  "TZHI": {
+   "name": "Takazhi Halt",
+   "location": {
+    "latitude": 9.371005,
+    "longitude": 76.409151
+   }
+  },
+  "UGU": {
+   "name": "Ugu Halt",
+   "location": {
+    "latitude": 26.777929,
+    "longitude": 80.323173
+   }
+  },
+  "UMAR": {
+   "name": "Umar",
+   "location": {
+    "latitude": 25.826629,
+    "longitude": 91.732485
+   }
+  },
+  "UPRD": {
+   "name": "Usmanpur Dehat Halt",
+   "location": {
+    "latitude": 29.549643,
+    "longitude": 77.378165
+   }
+  },
+  "URGR": {
+   "name": "Udaygiri - Ratnagiri Road",
+   "location": {
+    "latitude": 20.63681,
+    "longitude": 86.206732
+   }
+  },
+  "VDNP": {
+   "name": "Baijnathpur Andoli Halt",
+   "location": {
+    "latitude": 26.258965,
+    "longitude": 86.700212
+   }
+  },
+  "VE": {
+   "name": "Veli Halt",
+   "location": {
+    "latitude": 8.523016,
+    "longitude": 76.882798
+   }
+  },
+  "VGR": {
+   "name": "Vagra",
+   "location": {
+    "latitude": 21.849485,
+    "longitude": 72.844379
+   }
+  },
+  "VPUN": {
+   "name": "Velpuru Halt",
+   "location": {
+    "latitude": 16.157302,
+    "longitude": 79.859623
+   }
+  },
+  "VRZ": {
+   "name": "Vallapuzha Halt",
+   "location": {
+    "latitude": 10.830678,
+    "longitude": 76.253178
+   }
+  },
+  "VTPR": {
+   "name": "Vitthalapur",
+   "location": {
+    "latitude": 21.045264,
+    "longitude": 77.805707
+   }
+  },
+  "VVE": {
+   "name": "Valivade",
+   "location": {
+    "latitude": 16.70384,
+    "longitude": 74.299725
+   }
+  },
+  "VVGH": {
+   "name": "VV Giri Halt",
+   "location": {
+    "latitude": 25.570907,
+    "longitude": 84.178312
+   }
+  },
+  "WKND": {
+   "name": "Wanawar Koteshwarnath Dham Halt",
+   "location": {
+    "latitude": 25.055878,
+    "longitude": 84.974324
+   }
+  },
+  "WTS": {
+   "name": "Sorath Vanthli",
+   "location": {
+    "latitude": 21.481579,
+    "longitude": 70.328405
+   }
+  },
+  "XARP": {
+   "name": "Zarap",
+   "location": {
+    "latitude": 15.947994,
+    "longitude": 73.733914
+   }
+  },
+  "YLBA": {
+   "name": "Yelburga",
+   "location": {
+    "latitude": 15.611035,
+    "longitude": 76.028322
+   }
+  },
+  "ZRD": {
+   "name": "Jiradei",
+   "location": {
+    "latitude": 26.220484,
+    "longitude": 84.256196
+   }
+  }
+ },
+ "toCheck": [
+  {
+   "code": "NCA",
+   "name": "Nizchatia",
+   "atlasName": "Nizchatia",
+   "km": 11.7
+  },
+  {
+   "code": "KMGE",
+   "name": "Kumahu",
+   "atlasName": "Kumahu",
+   "km": 10.9
+  },
+  {
+   "code": "KVD",
+   "name": "Khurmabad",
+   "atlasName": "Khurmabad Road",
+   "km": 10.9
+  },
+  {
+   "code": "MNGR",
+   "name": "Mohan Nagar",
+   "atlasName": "Mohan Nagar",
+   "km": 8.5
+  },
+  {
+   "code": "MSWA",
+   "name": "Masaniwala",
+   "atlasName": "Masani Wala Halt",
+   "km": 8.2
+  },
+  {
+   "code": "AGMN",
+   "name": "Agomoni",
+   "atlasName": "Agomoni",
+   "km": 7.6
+  },
+  {
+   "code": "BDYR",
+   "name": "Bidyadabri",
+   "atlasName": "Bidyadabri",
+   "km": 7.6
+  },
+  {
+   "code": "PCT",
+   "name": "Panchtalavda Road",
+   "atlasName": "Panchtalavda Road",
+   "km": 6.4
+  },
+  {
+   "code": "CKLA",
+   "name": "Chak Banwala",
+   "atlasName": "Chak Banwala F",
+   "km": 5.2
+  },
+  {
+   "code": "KBSH",
+   "name": "Krishna Ballabh Sahay Halt",
+   "atlasName": "Krishnaballabh Sahay Halt",
+   "km": 5.2
+  },
+  {
+   "code": "TRAH",
+   "name": "Taranga Hill",
+   "atlasName": "Taranga Hill",
+   "km": 5.1
+  },
+  {
+   "code": "BFM",
+   "name": "Bhalui",
+   "atlasName": "Bhalui BH",
+   "km": 4.9
+  },
+  {
+   "code": "RKY",
+   "name": "Kothariya",
+   "atlasName": "Kothariya",
+   "km": 4.9
+  },
+  {
+   "code": "BZGT",
+   "name": "Bazarghat",
+   "atlasName": "Bazarghat Halt",
+   "km": 4.7
+  },
+  {
+   "code": "RTBR",
+   "name": "Ratabari",
+   "atlasName": "Ratabari",
+   "km": 4.7
+  },
+  {
+   "code": "GHB",
+   "name": "Gahri Bhagi",
+   "atlasName": "Gahri Bhagi Halt",
+   "km": 4.6
+  },
+  {
+   "code": "KFF",
+   "name": "Kolde",
+   "atlasName": "Kolde",
+   "km": 4.6
+  },
+  {
+   "code": "HTGR",
+   "name": "Hathigadh",
+   "atlasName": "Hathigadh",
+   "km": 4.5
+  },
+  {
+   "code": "RSJ",
+   "name": "Rayser Jagir",
+   "atlasName": "Raisar Jagir",
+   "km": 4.3
+  },
+  {
+   "code": "BUGY",
+   "name": "MASANIWALA",
+   "atlasName": "Bugia Halt",
+   "km": 4.2
+  },
+  {
+   "code": "BJPR",
+   "name": "Vijaypur Road",
+   "atlasName": "Bijaipur Road",
+   "km": 4.1
+  },
+  {
+   "code": "MADP",
+   "name": "Madhapar Road",
+   "atlasName": "Madhapur Road",
+   "km": 4.0
+  },
+  {
+   "code": "MNP",
+   "name": "Mananpur Railway Station",
+   "atlasName": "Mananpur",
+   "km": 4.0
+  },
+  {
+   "code": "KQS",
+   "name": "Kailaras",
+   "atlasName": "Kailaras",
+   "km": 3.9
+  },
+  {
+   "code": "MUW",
+   "name": "Mathurapur railway station",
+   "atlasName": "Mathurapur BH",
+   "km": 3.9
+  },
+  {
+   "code": "PRUR",
+   "name": "Prithvirajpur",
+   "atlasName": "Prithvirajpur",
+   "km": 3.8
+  },
+  {
+   "code": "CHRU",
+   "name": "Chamrua",
+   "atlasName": "Chamrua",
+   "km": 3.7
+  },
+  {
+   "code": "NRNR",
+   "name": "Nurnagar",
+   "atlasName": "Nurnagar Halt",
+   "km": 3.6
+  },
+  {
+   "code": "KHNR",
+   "name": "Kachnara",
+   "atlasName": "Kachnara",
+   "km": 3.5
+  },
+  {
+   "code": "SRVN",
+   "name": "Sravanur",
+   "atlasName": "Sravanur Halt",
+   "km": 3.4
+  },
+  {
+   "code": "SVF",
+   "name": "Sri Venkataperumal Rajupuram",
+   "atlasName": "Sri Venkata Perumal Rajapuram",
+   "km": 3.2
+  },
+  {
+   "code": "ANC",
+   "name": "Annechakanahali",
+   "atlasName": "Annechakanahalli Halt",
+   "km": 3.0
+  },
+  {
+   "code": "BMVR",
+   "name": "Bhaner Minawada Road",
+   "atlasName": "Bhaner Minawada Road",
+   "km": 3.0
+  },
+  {
+   "code": "TRW",
+   "name": "Tarsod",
+   "atlasName": "Tarsod",
+   "km": 2.7
+  },
+  {
+   "code": "BNJL",
+   "name": "Binjhol Halt",
+   "atlasName": "Binjhol Halt",
+   "km": 2.6
+  },
+  {
+   "code": "SNKX",
+   "name": "Sankra",
+   "atlasName": "Sankra PH",
+   "km": 2.5
+  },
+  {
+   "code": "BIB",
+   "name": "Birpur",
+   "atlasName": "Birpur",
+   "km": 2.4
+  },
+  {
+   "code": "JPO",
+   "name": "Jora Alapur",
+   "atlasName": "Jora Alapur",
+   "km": 2.4
+  },
+  {
+   "code": "KDX",
+   "name": "Kada Bari Halt",
+   "atlasName": "Kadabari Halt",
+   "km": 2.4
+  },
+  {
+   "code": "PNV",
+   "name": "Panevadi",
+   "atlasName": "Panewadi",
+   "km": 2.4
+  },
+  {
+   "code": "ALS",
+   "name": "Amlori Sarsar",
+   "atlasName": "Amlori Sarsar",
+   "km": 2.3
+  },
+  {
+   "code": "BVW",
+   "name": "Bahmni Wala",
+   "atlasName": "Bahminiwala",
+   "km": 2.3
+  },
+  {
+   "code": "DSD",
+   "name": "Dosvada",
+   "atlasName": "Dosvada",
+   "km": 2.3
+  },
+  {
+   "code": "KVC",
+   "name": "Kaparpura",
+   "atlasName": "Kaparpura",
+   "km": 2.3
+  },
+  {
+   "code": "MRLM",
+   "name": "Marudalam",
+   "atlasName": "Marudalam",
+   "km": 2.3
+  },
+  {
+   "code": "TCNR",
+   "name": "Tiruchanur",
+   "atlasName": "Tiruchanur",
+   "km": 2.3
+  },
+  {
+   "code": "KVO",
+   "name": "Kevdi Road",
+   "atlasName": "Kevdi Road",
+   "km": 2.2
+  },
+  {
+   "code": "MHT",
+   "name": "New Manjhi",
+   "atlasName": "Manjhi",
+   "km": 2.2
+  },
+  {
+   "code": "BBPR",
+   "name": "Babupur",
+   "atlasName": "Babupur Halt",
+   "km": 2.1
+  },
+  {
+   "code": "GRKA",
+   "name": "Gurha Kemla",
+   "atlasName": "Gurha Kemla Halt",
+   "km": 2.1
+  },
+  {
+   "code": "KKRD",
+   "name": "Kikakui Road",
+   "atlasName": "Kikakui Road",
+   "km": 2.1
+  },
+  {
+   "code": "KOBL",
+   "name": "Kechobahal",
+   "atlasName": "Kenchhobahal",
+   "km": 2.1
+  },
+  {
+   "code": "KTGM",
+   "name": "Kayasthagram",
+   "atlasName": "Kayasthagram",
+   "km": 2.1
+  },
+  {
+   "code": "NGMW",
+   "name": "Nagamalai West",
+   "atlasName": "Nagamalai West Halt",
+   "km": 2.1
+  },
+  {
+   "code": "SBL",
+   "name": "Sabalgarh",
+   "atlasName": "Sabalgarh",
+   "km": 2.1
+  },
+  {
+   "code": "CLDR",
+   "name": "Chilikidara",
+   "atlasName": "Chilikidara",
+   "km": 2.0
+  }
+ ]
+}

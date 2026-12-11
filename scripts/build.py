@@ -7,6 +7,8 @@ Inputs
 - helplines.json         numbers that work at every station, each with a source
 - generated/osm.json     machine-made from OpenStreetMap and the datameet list (scripts/from_osm.py)
 - generated/railtel_wifi.json  stations with RailTel's RailWire Wi-Fi (scripts/from_railtel.py)
+- generated/atlas.json   names and positions from the Indian Railway Atlas for stations OpenStreetMap
+                         doesn't have (scripts/from_atlas.py)
 - facts/<CODE>.json      facts people add by hand, each with a source and the date it was checked
 
 A hand-added fact wins over a generated one of the same kind, and `remove` takes out a generated
@@ -137,6 +139,32 @@ def check_fact_file(path: str, problems: Problems) -> dict | None:
     return doc
 
 
+def with_atlas(generated: dict, atlas: dict) -> dict:
+    """Add the atlas's stations, and its positions where this list has none or only datameet's."""
+    out = dict(generated)
+    for code, item in (atlas.get("stations") or {}).items():
+        base = dict(out.get(code) or {"name": item["name"]})
+        if "openStreetMap" in (base.get("credits") or []) and base.get("location"):
+            continue  # OpenStreetMap's position stands; a disagreement is listed under toCheck
+        base["location"] = item["location"]
+        base["credits"] = sorted(set(base.get("credits") or []) | {"indianRailwayAtlas"})
+        out[code] = base
+    return out
+
+
+def check_atlas(atlas: dict, problems: Problems) -> None:
+    where = "generated/atlas.json"
+    checked_date(atlas.get("checkedOn"), where, problems)
+    for code, item in (atlas.get("stations") or {}).items():
+        location = item.get("location") or {}
+        if not CODE_RE.match(code):
+            problems.add(where, f"bad station code {code!r}")
+        if not (isinstance(item.get("name"), str) and 0 < len(item["name"]) <= MAX_TEXT):
+            problems.add(where, f"{code}: bad name")
+        if not (6 <= location.get("latitude", 0) <= 37.5 and 68 <= location.get("longitude", 0) <= 97.5):
+            problems.add(where, f"{code}: position outside India")
+
+
 def merge(generated: dict, facts: dict[str, dict], extracted: str, wifi: dict | None = None) -> dict:
     wifi = wifi or {}
     wifi_codes, wifi_day = set(wifi.get("stations") or []), wifi.get("checkedOn")
@@ -261,6 +289,8 @@ Not an official Indian Railways source.</p>
 <ul>
 <li><a href="https://www.openstreetmap.org/">OpenStreetMap</a> (© OpenStreetMap contributors): stations and the places mapped around them.</li>
 <li><a href="https://github.com/datameet/railways">datameet's station list</a>: names and positions OpenStreetMap doesn't have yet.</li>
+<li><a href="https://indianrailways.gov.in/map/map/index.html">Indian Railway Atlas</a>, Ministry of Railways:
+names and positions of stations OpenStreetMap doesn't have yet.</li>
 <li><a href="https://www.railtel.in/key-projects/station-wi-fi-project.html">RailTel's list of stations with Wi-Fi</a>.
 {unmatched:,} names on it still need matching to a station code.</li>
 <li>People who saw it at the station or found it on an official railway page.</li>
@@ -320,6 +350,12 @@ def main() -> int:
     for code in generated:
         if not CODE_RE.match(code):
             problems.add("generated/osm.json", f"bad station code {code!r}")
+
+    atlas_path = os.path.join(ROOT, "generated", "atlas.json")
+    atlas = read(atlas_path, problems) if os.path.exists(atlas_path) else {}
+    if atlas:
+        check_atlas(atlas, problems)
+    generated = with_atlas(generated, atlas or {})
 
     wifi_path = os.path.join(ROOT, "generated", "railtel_wifi.json")
     wifi = read(wifi_path, problems) if os.path.exists(wifi_path) else {}

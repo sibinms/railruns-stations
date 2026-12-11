@@ -64,6 +64,6 @@ python scripts/build.py --check  # check only (runs on every pull request)
 ```
 
 Every change merged into `main` is built and published on GitHub Pages as `stations.json`, with a readable
-summary and station lookup at https://sibinms.github.io/railruns-stations/.
+summary and station lookup at https://railruns.org/ (the file itself: https://railruns.org/stations.json).
 The RailRuns server reads that file (its `STATION_FACTS_URL` setting) every few hours and keeps
 its own copy, so it never depends on this repository being reachable.

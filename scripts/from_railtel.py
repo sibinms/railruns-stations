@@ -249,9 +249,11 @@ def main() -> int:
             else:
                 unmatched.setdefault(state_name, []).append(name)
 
+    # The day the page was fetched (--fetch), not the day this script ran.
+    checked_on = date.fromtimestamp(os.path.getmtime(PAGE)).isoformat()
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump({"source": SOURCE, "checkedOn": date.today().isoformat(), "stations": sorted(matched),
+        json.dump({"source": SOURCE, "checkedOn": checked_on, "stations": sorted(matched),
                    "unmatched": unmatched}, f, ensure_ascii=False, indent=1)
         f.write("\n")
     if "--explain" in sys.argv:  # every decision, to check the matching by eye

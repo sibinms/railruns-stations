@@ -147,7 +147,8 @@ def merge(generated: dict, facts: dict[str, dict], extracted: str, wifi: dict | 
         remove = set(fact.get("remove") or [])
         facilities = {f["kind"]: {k: v for k, v in f.items() if k in ("kind", "where")}
                       for f in base.get("facilities", []) if f["kind"] not in remove}
-        dates = [extracted] if base else []
+        # OSM facts carry the day their state was downloaded; a station known only from datameet has no OSM facts.
+        dates = [base["extractedOn"]] if base.get("extractedOn") else []
         if code in wifi_codes and "wifi" not in remove:
             facilities.setdefault("wifi", {"kind": "wifi"})
             dates.append(wifi_day)

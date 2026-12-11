@@ -11,6 +11,12 @@ It contains information from OpenStreetMap (https://www.openstreetmap.org/copyri
 © OpenStreetMap contributors, made available under the ODbL, and from the datameet Indian Railways
 station list (https://github.com/datameet/railways), dedicated to the public domain under CC0.
 
-Anything shown from it must credit "© OpenStreetMap contributors".
+It also contains station names and positions from the Indian Railway Atlas, Ministry of Railways,
+Government of India (https://indianrailways.gov.in/map/map/index.html), reproduced under the
+Ministry's copyright policy (https://indianrailways.gov.in/footer/copyright-policy). Stations that
+use them carry the credit "indianRailwayAtlas". This list is not an official Indian Railways source.
+
+Anything shown from it must credit "© OpenStreetMap contributors", and, where atlas facts are
+shown, "Source: Indian Railway Atlas, Ministry of Railways".
 
 The scripts in scripts/ are under the MIT License: use them for anything, with no warranty.

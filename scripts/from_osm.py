@@ -159,7 +159,7 @@ def main() -> int:
             if tags.get("railway") in ("station", "halt"):
                 if is_metro(tags):
                     continue
-                stations.append({"p": p, "tags": tags, "node": element.get("type") == "node"})
+                stations.append({"p": p, "tags": tags, "node": element.get("type") == "node", "day": stamp})
                 continue
             kind = None
             amenity = tags.get("amenity")
@@ -268,6 +268,8 @@ def main() -> int:
                        for k, d in sorted(nearest.items(), key=lambda kv: kv[1])],
             "contacts": [{"kind": "station", "number": number}] if (number := phone(tags)) else [],
             "credits": ["openStreetMap"],
+            # The day its state was downloaded: states are fetched one at a time, and one may be fetched again later.
+            "extractedOn": station["day"] or extracted,
         }
         out[code] = entry
 

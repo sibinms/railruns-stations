@@ -21,6 +21,8 @@ URL = "https://overpass-api.de/api/interpreter"
 AGENT = "RailRuns-station-data/0.1 (one-off extract, per state, paced)"
 
 STATES = """AN AP AR AS BR CG CH DH DL GA GJ HP HR JH JK KA KL LA LD MH ML MN MP MZ NL OD PB PY RJ SK TN TR TS UK UP WB""".split()
+# Places with no railway station mapped yet: an empty answer for these is expected, for any other it's a failed request.
+NO_RAILWAY = {"AN", "DH", "LA", "LD", "SK"}
 
 AMENITY = "toilets|drinking_water|atm|bank|parking|taxi|waiting_room|pharmacy|luggage_locker|left_luggage|restaurant|fast_food|cafe|food_court|police|hospital|clinic|bus_station|fuel"
 
@@ -57,7 +59,11 @@ def main() -> None:
         for attempt in range(7):
             try:
                 data = fetch(iso)
-                json.loads(data)  # only keep a real answer
+                answer = json.loads(data)  # only keep a real answer
+                stations = sum(1 for e in answer.get("elements", []) if e.get("tags", {}).get("railway") in ("station", "halt"))
+                if stations == 0 and iso not in NO_RAILWAY:
+                    # A busy server can answer with a well-formed but empty list (West Bengal, Dec 2026).
+                    raise ValueError("no stations in the answer")
                 with open(path, "wb") as f:
                     f.write(data)
                 print(iso, "ok", len(data), flush=True)

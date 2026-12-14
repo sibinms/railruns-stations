@@ -16,6 +16,7 @@ For each station code (`KTYM`):
 | `facilities` | Things at the station, with where when known | `{"kind": "lift", "where": "Platform 1"}` |
 | `nearby` | The nearest of each kind of place within 300 m | `{"kind": "atm", "distanceMeters": 80}` |
 | `contacts` | The station's own official numbers | `{"kind": "station", "number": "0481 2560000"}` |
+| `about` | Where it is and how it fits in the network, when known: `state` (a code such as `KL`), `zone` (such as `SR`), `localName` (its name in the state's main language), `district` (or `place`, when only the town is known), `division`, `lines`, `next` (the next station codes along its lines), `opened` (a year) and `wikidata` (its Wikidata item) | `{"state": "KL", "zone": "SR", "division": "Thiruvananthapuram", "next": ["AMLR", "MGK", "TCR"]}` |
 
 Plus `helplines.json`: numbers that work at every station (139, the railway's helpline for security,
 medical help and complaints, and 112, India's emergency number).
@@ -41,12 +42,16 @@ Kinds:
    OpenStreetMap disagree, OpenStreetMap is kept and the station is listed under `toCheck` in `generated/atlas.json`.
    Reproduced under the Ministry's [copyright policy](https://indianrailways.gov.in/footer/copyright-policy); stations
    that use it carry the credit `indianRailwayAtlas`.
-4. **RailTel's list of stations with RailWire Wi-Fi**
+4. **Wikidata** (CC0): the district, railway division, lines, next stations and opening year of each station
+   OpenStreetMap links to a Wikidata item. `scripts/from_wikidata.py` asks for them a few hundred at a time and
+   skips an item whose own station code disagrees with OpenStreetMap's; the state, zone and own-script name come
+   from OpenStreetMap itself.
+5. **RailTel's list of stations with RailWire Wi-Fi**
    ([railtel.in](https://www.railtel.in/key-projects/station-wi-fi-project.html)), the railway's own telecom company.
    The page gives names by state; `scripts/from_railtel.py` matches each to a code in the same state (allowing for
    spelling differences such as "Narsaraopet" and "Narasaraopet") and keeps only single, clear matches. Names it couldn't match are listed under `unmatched` in `generated/railtel_wifi.json`:
    adding one by hand (a `wifi` fact with that page as its source) is an easy first contribution.
-5. **People**: `facts/<CODE>.json`, one file per station, each fact with an official source or
+6. **People**: `facts/<CODE>.json`, one file per station, each fact with an official source or
    "seen at the station", and the date it was checked. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Coverage depends on what has been mapped or added: many stations have a name and position only.
@@ -59,6 +64,7 @@ python scripts/fetch_osm.py      # slow and polite: one state at a time, from th
 python scripts/from_osm.py       # .cache/osm -> generated/osm.json
 python scripts/from_atlas.py --fetch && python scripts/from_atlas.py       # -> generated/atlas.json
 python scripts/from_railtel.py --fetch && python scripts/from_railtel.py   # -> generated/railtel_wifi.json
+python scripts/from_wikidata.py  # generated/osm.json -> generated/wikidata.json (slow and polite, batched)
 python scripts/build.py          # check everything, then write dist/stations.json and dist/index.html
 python scripts/build.py --check  # check only (runs on every pull request)
 ```

@@ -9,6 +9,8 @@ Inputs
 - generated/railtel_wifi.json  stations with RailTel's RailWire Wi-Fi (scripts/from_railtel.py)
 - generated/atlas.json   names and positions from the Indian Railway Atlas for stations OpenStreetMap
                          doesn't have (scripts/from_atlas.py)
+- generated/wikidata.json  district, division, lines, next stations and opening year from Wikidata
+                         (scripts/from_wikidata.py)
 - facts/<CODE>.json      facts people add by hand, each with a source and the date it was checked
 
 A hand-added fact wins over a generated one of the same kind, and `remove` takes out a generated
@@ -25,6 +27,9 @@ import os
 import re
 import sys
 from datetime import date
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from from_osm import LOCAL_LANGUAGE, STATES, ZONES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FORMAT = 1
@@ -165,8 +170,54 @@ def check_atlas(atlas: dict, problems: Problems) -> None:
             problems.add(where, f"{code}: position outside India")
 
 
-def merge(generated: dict, facts: dict[str, dict], extracted: str, wifi: dict | None = None) -> dict:
+QID_RE = re.compile(r"^Q[1-9][0-9]{0,9}$")
+
+
+def check_about(where: str, info: dict, known: set[str], problems: Problems) -> None:
+    """The "about" facts of one station: where it is, its zone and division, its lines and neighbours."""
+    for key in info:
+        if key not in {"state", "zone", "localName", "wikidata", "district", "place", "division", "lines", "next",
+                       "opened"}:
+            problems.add(where, f"unknown about field {key!r}")
+    if "state" in info and info["state"] not in STATES:
+        problems.add(where, f"unknown state {info['state']!r}")
+    if "zone" in info and info["zone"] not in ZONES:
+        problems.add(where, f"unknown zone {info['zone']!r}")
+    local = info.get("localName")
+    # Indian scripts use zero-width joiners inside words, which isprintable() rejects.
+    if local is not None and not (isinstance(local, dict) and local.get("language") in set(LOCAL_LANGUAGE.values())
+                                  and text_ok(str(local.get("name") or "").replace("\u200c", "").replace("\u200d", ""))):
+        problems.add(where, "localName needs a known language and a short name")
+    if "wikidata" in info and not (isinstance(info["wikidata"], str) and QID_RE.match(info["wikidata"])):
+        problems.add(where, "wikidata must be an item id like Q2723139")
+    for key in ("district", "place", "division"):
+        if key in info and not text_ok(info[key]):
+            problems.add(where, f"{key} must be short plain text")
+    if "lines" in info and not (isinstance(info["lines"], list) and all(text_ok(x) for x in info["lines"])):
+        problems.add(where, "lines must be a list of short names")
+    if "next" in info and not (isinstance(info["next"], list) and all(c in known for c in info["next"])):
+        problems.add(where, "next must list known station codes")
+    if "opened" in info and not (isinstance(info["opened"], int) and 1850 <= info["opened"] <= date.today().year):
+        problems.add(where, "opened must be a year")
+
+
+def about(base: dict, wiki: dict) -> dict:
+    """OpenStreetMap says where it is, its zone and own-script name; Wikidata adds the rest."""
+    out = {k: v for k, v in (base.get("about") or {}).items()}
+    for key in ("district", "place", "division", "lines", "next", "opened"):
+        if key in wiki:
+            out[key] = wiki[key]
+    if "district" in out:
+        out.pop("place", None)
+    if wiki.get("wikidata"):
+        out.setdefault("wikidata", wiki["wikidata"])
+    return out
+
+
+def merge(generated: dict, facts: dict[str, dict], extracted: str, wifi: dict | None = None,
+          wikidata: dict | None = None) -> dict:
     wifi = wifi or {}
+    wiki_stations = (wikidata or {}).get("stations") or {}
     wifi_codes, wifi_day = set(wifi.get("stations") or []), wifi.get("checkedOn")
     stations: dict[str, dict] = {}
     for code in sorted(set(generated) | set(facts)):
@@ -199,6 +250,8 @@ def merge(generated: dict, facts: dict[str, dict], extracted: str, wifi: dict | 
             entry["checkedOn"] = max(dates) if dates else extracted
         if base.get("credits"):
             entry["credits"] = base["credits"]
+        if info := about(base, wiki_stations.get(code) or {}):
+            entry["about"] = info
         stations[code] = entry
     return stations
 
@@ -298,6 +351,8 @@ coach position. Station pages: <a href="https://railruns.com/stations/">railruns
 <li><a href="https://github.com/datameet/railways">datameet's station list</a>: names and positions OpenStreetMap doesn't have yet.</li>
 <li><a href="https://indianrailways.gov.in/map/map/index.html">Indian Railway Atlas</a>, Ministry of Railways:
 names and positions of stations OpenStreetMap doesn't have yet.</li>
+<li><a href="https://www.wikidata.org/">Wikidata</a> (CC0): the district, railway division, lines,
+next stations and opening year of stations OpenStreetMap links to it.</li>
 <li><a href="https://www.railtel.in/key-projects/station-wi-fi-project.html">RailTel's list of stations with Wi-Fi</a>.
 {unmatched:,} names on it still need matching to a station code.</li>
 <li>People who saw it at the station or found it on an official railway page.</li>
@@ -372,6 +427,15 @@ def main() -> int:
             if code not in generated:
                 problems.add("generated/railtel_wifi.json", f"unknown station code {code!r}")
 
+    wikidata_path = os.path.join(ROOT, "generated", "wikidata.json")
+    wikidata = read(wikidata_path, problems) if os.path.exists(wikidata_path) else {}
+    if wikidata:
+        checked_date(wikidata.get("checkedOn"), "generated/wikidata.json", problems)
+    for code, base in generated.items():
+        info = about(base, ((wikidata or {}).get("stations") or {}).get(code) or {})
+        if info:
+            check_about(f"{code} about", info, set(generated), problems)
+
     if problems:
         print(f"{len(problems)} problem(s):", file=sys.stderr)
         for line in problems:
@@ -383,7 +447,7 @@ def main() -> int:
 
     extracted = generated_doc.get("extractedOn") or date.today().isoformat()
     built = {"format": FORMAT, "builtOn": date.today().isoformat(), "helplines": helplines,
-             "stations": merge(generated, facts, extracted, wifi)}
+             "stations": merge(generated, facts, extracted, wifi, wikidata)}
     os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
     out = os.path.join(ROOT, "dist", "stations.json")
     with open(out, "w", encoding="utf-8") as f:

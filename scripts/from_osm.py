@@ -15,6 +15,9 @@ Rules (kept deliberately cautious; a wrong "yes" is worse than a missing one):
 - Nearby: the nearest food, ATM, pharmacy, hospital, police, toilets, drinking water, parking,
   taxi stand, bus station and hotel within 300 m, rounded to 10 m.
 - Stations OSM doesn't have come from datameet with a name and position only.
+- About the station: the state (the one its OSM extract was fetched for), the railway zone (from the
+  `operator` tag, only when it names a known zone), its name in the state's main language (from the
+  `name:<language>` tag) and its Wikidata item (for scripts/from_wikidata.py).
 
 Usage: python scripts/from_osm.py
 """
@@ -49,6 +52,36 @@ NEARBY = {
     "parking": "parking", "taxi": "taxi", "bus_station": "bus",
 }
 AT_STATION = {"waiting_room": "waitingRoom", "left_luggage": "cloakRoom", "luggage_locker": "cloakRoom"}
+
+# scripts/build.py checks the built file against STATES, LOCAL_LANGUAGE and ZONES.
+STATES = {
+    "AN": "Andaman and Nicobar Islands", "AP": "Andhra Pradesh", "AR": "Arunachal Pradesh", "AS": "Assam",
+    "BR": "Bihar", "CG": "Chhattisgarh", "CH": "Chandigarh", "DH": "Dadra and Nagar Haveli and Daman and Diu",
+    "DL": "Delhi", "GA": "Goa", "GJ": "Gujarat", "HP": "Himachal Pradesh", "HR": "Haryana", "JH": "Jharkhand",
+    "JK": "Jammu and Kashmir", "KA": "Karnataka", "KL": "Kerala", "LA": "Ladakh", "LD": "Lakshadweep",
+    "MH": "Maharashtra", "ML": "Meghalaya", "MN": "Manipur", "MP": "Madhya Pradesh", "MZ": "Mizoram",
+    "NL": "Nagaland", "OD": "Odisha", "PB": "Punjab", "PY": "Puducherry", "RJ": "Rajasthan", "SK": "Sikkim",
+    "TN": "Tamil Nadu", "TR": "Tripura", "TS": "Telangana", "UK": "Uttarakhand", "UP": "Uttar Pradesh",
+    "WB": "West Bengal",
+}
+# The language a station's own-script name is shown in, by state. States not listed show none.
+LOCAL_LANGUAGE = {
+    "KL": "ml", "TN": "ta", "PY": "ta", "KA": "kn", "AP": "te", "TS": "te", "MH": "mr", "GJ": "gu",
+    "WB": "bn", "TR": "bn", "OD": "or", "PB": "pa", "AS": "as",
+    "UP": "hi", "BR": "hi", "MP": "hi", "RJ": "hi", "HR": "hi", "DL": "hi", "CH": "hi", "UK": "hi",
+    "HP": "hi", "JH": "hi", "CG": "hi",
+}
+ZONES = {
+    "CR": "Central Railway", "ER": "Eastern Railway", "ECR": "East Central Railway", "ECoR": "East Coast Railway",
+    "NR": "Northern Railway", "NCR": "North Central Railway", "NER": "North Eastern Railway",
+    "NFR": "Northeast Frontier Railway", "NWR": "North Western Railway", "SR": "Southern Railway",
+    "SCR": "South Central Railway", "SER": "South Eastern Railway", "SECR": "South East Central Railway",
+    "SWR": "South Western Railway", "WR": "Western Railway", "WCR": "West Central Railway",
+    "KR": "Konkan Railway", "SCoR": "South Coast Railway",
+}
+ZONE_BY_NAME = {name.lower(): code for code, name in ZONES.items()}
+ZONE_BY_NAME.update({name.lower() + "s": code for code, name in ZONES.items()})  # "Central Railways"
+WIKIDATA_RE = re.compile(r"^Q[1-9][0-9]{0,9}$")
 
 
 def meters(a: tuple[float, float], b: tuple[float, float]) -> float:
@@ -86,6 +119,28 @@ def english_name(tags: dict) -> str | None:
         if value and all(ord(ch) < 0x250 for ch in value) and len(value) <= 80:
             return value
     return None
+
+
+def zone(tags: dict) -> str | None:
+    value = (tags.get("operator") or "").strip()
+    if value in ZONES:
+        return value
+    return ZONE_BY_NAME.get(value.lower())
+
+
+def about(tags: dict, state: str) -> dict:
+    out: dict = {}
+    if state in STATES:
+        out["state"] = state
+    if code := zone(tags):
+        out["zone"] = code
+    language = LOCAL_LANGUAGE.get(state)
+    local = (tags.get(f"name:{language}") or "").strip() if language else ""
+    if local and len(local) <= 80 and any(ord(ch) >= 0x900 for ch in local):
+        out["localName"] = {"language": language, "name": local}
+    if WIKIDATA_RE.match(tags.get("wikidata") or ""):
+        out["wikidata"] = tags["wikidata"]
+    return out
 
 
 def phone(tags: dict) -> str | None:
@@ -144,6 +199,7 @@ def main() -> int:
     extracted = None
     seen: set[tuple[str, int]] = set()
     for path in files:
+        state = os.path.basename(path)[len("state-"):-len(".json")]
         with open(path, encoding="utf-8") as f:
             doc = json.load(f)
         stamp = (doc.get("osm3s") or {}).get("timestamp_osm_base", "")[:10]
@@ -159,7 +215,8 @@ def main() -> int:
             if tags.get("railway") in ("station", "halt"):
                 if is_metro(tags):
                     continue
-                stations.append({"p": p, "tags": tags, "node": element.get("type") == "node", "day": stamp})
+                stations.append({"p": p, "tags": tags, "node": element.get("type") == "node", "day": stamp,
+                                 "state": state})
                 continue
             kind = None
             amenity = tags.get("amenity")
@@ -271,6 +328,8 @@ def main() -> int:
             # The day its state was downloaded: states are fetched one at a time, and one may be fetched again later.
             "extractedOn": station["day"] or extracted,
         }
+        if info := about(tags, station["state"]):
+            entry["about"] = info
         out[code] = entry
 
     added_from_datameet = 0
